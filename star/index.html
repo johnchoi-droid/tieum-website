@@ -28,6 +28,21 @@
     .st * { box-sizing:border-box; }
     .st-wrap { max-width:1080px; margin:0 auto; padding:0 24px; }
 
+    /* 추천사 */
+    .endorse{display:grid;grid-template-columns:240px 1fr;gap:48px;align-items:start}
+    .endorse .who img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:4px;box-shadow:0 18px 40px -24px rgba(15,40,72,.4);display:block}
+    .endorse .who b{display:block;margin-top:16px;font-size:1.08rem;font-weight:900;color:var(--ink)}
+    .endorse .who span{display:block;margin-top:4px;font-size:.86rem;line-height:1.65;color:var(--muted)}
+    .endorse .letter{border-left:3px solid var(--gold);padding-left:28px;min-width:0}
+    .endorse .letter h3{font-size:clamp(1.2rem,2.2vw,1.5rem);font-weight:900;color:var(--ink);letter-spacing:-.03em;line-height:1.45;margin-bottom:20px}
+    .endorse .letter p{color:#3b4456;line-height:1.9;margin-top:14px}
+    .endorse .letter details summary{margin-top:18px;cursor:pointer;color:#d9480f;font-weight:700;font-size:.92rem;list-style:none}
+    .endorse .letter details summary::-webkit-details-marker{display:none}
+    .endorse .letter details[open] summary{display:none}
+    .endorse .letter .sign{margin-top:22px;font-size:.88rem;color:var(--muted)}
+    @media (max-width:760px){.endorse{grid-template-columns:1fr;gap:28px}.endorse .who{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:center}.endorse .who b{margin-top:0}.endorse .letter{padding-left:18px}}
+    .endorse+.endorse{margin-top:64px;padding-top:64px;border-top:1px solid var(--line)}
+
     /* 히어로 */
     .st-hero { position:relative; overflow:hidden; background:var(--navy); color:#fff; }
     .st-hero > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:62% 30%; }
@@ -220,6 +235,50 @@
   </section>
 
   <!-- 특강 분야 -->
+  <section class="st-sec" id="endorse">
+    <div class="st-wrap">
+      <span class="st-kicker">RECOMMENDATION</span>
+      <h2 class="st-h2">교육 현장에서 보내온 추천사</h2>
+    <div class="endorse" style="margin-top:40px">
+      <div class="who">
+        <img src="img/park-hasik.jpg" alt="하나고등학교 박하식 교장" loading="lazy" width="521" height="640">
+        <div><b>박하식</b><span>하나고등학교 교장<br>전 민족사관고등학교 교장<br>한국 IB 교육학회 수석부회장</span></div>
+      </div>
+      <div class="letter">
+        <h3>질문을 품은 학생이 세계적 연구자를 만날 때</h3>
+        <p>1981년 처음 교단에 선 뒤로 제가 가장 오래 붙들어 온 화두는 "학생은 언제 진짜로 배우는가"입니다. 답은 늘 한곳으로 모입니다. 남이 낸 문제의 정답을 맞힐 때가 아니라, 스스로 던진 질문을 끝까지 추적해 볼 때입니다.</p>
+        <p>2010년 우리 공교육에 IB를 처음 도입했던 것도 바로 그 믿음 때문이었습니다. IB의 소논문(Extended Essay)을 쓰며 학생은 스스로 연구 질문을 세우고, 방법을 설계하며, 자료를 분석해 결론에 이르는 지적 여정을 홀로 완주합니다. 이 과정을 통과한 아이들은 지식을 소비하는 사람에서 지식을 생산하는 사람으로 거듭납니다. 성적표의 숫자에는 담기지 않는 이 결정적 변화를 저는 여러 학교 현장에서 거듭 확인해 왔습니다.</p>
+        <details>
+          <summary>추천사 전문 읽기 →</summary>
+          <p>‘STAR 멘토십 연구 프로그램’을 처음 마주했을 때 무릎을 치며 반가웠던 까닭도 여기에 있습니다. 학생들은 미국 연구중심대학의 석좌교수, 미국 물리학회(APS) 펠로우, 미국 대통령 신진과학자상(PECASE) 수상자 등 세계적 수준의 한인 과학자들이 제시한 실제 연구 과제를 붙들고 매주 온라인 연구 미팅을 이어갑니다. 우주물리학부터 첨단 반도체, AI 기반 금속 3D 프린팅과 바이오메디컬 공학에 이르는 최전선의 주제를 다루며, 교수님의 밀착 피드백 속에 자신만의 영문 연구 보고서를 완성하고 최종 발표(Showcase)까지 경험합니다.</p>
+          <p>교수 한 분이 7명 이내의 소수 인원만 지도하기에, 일방적인 강의를 듣는 자리가 아니라 ‘연구자가 사고하는 방식’을 곁에서 체화하는 도제식 배움의 장이 됩니다. 선행 연구 경험이나 유창한 영어 실력보다 ‘탐구하려는 태도’를 먼저 본다는 점 또한 교육자로서 참으로 귀하게 다가옵니다.</p>
+          <p>무엇보다 깊은 울림을 주는 것은 멘토들의 진심입니다. 낯선 이국땅에서 치열하게 학문의 길을 개척해 정상에 선 한인 석학들이, 한국의 후배들을 위해 기꺼이 자신의 연구실 문을 열어 주셨습니다. 이는 그 어떤 교과서로도 대신할 수 없는 살아 있는 가르침입니다. 오는 1월 미국 플로리다 캠퍼스에서 화면 너머로만 만나던 교수님과 마주 앉아 연구실을 둘러보고 함께 식사하며 진로를 나누는 순간, 학생들은 ‘나도 저 길을 걸을 수 있다’는 가장 선명한 이정표를 가슴에 품게 될 것입니다.</p>
+          <p>과학을 좋아하지만 그 호기심을 어디로, 어떻게 확장해야 할지 막막했던 학생, 교과서 너머의 진짜 질문을 품고 있는 학생에게 이번 겨울은 평생의 지적 궤도를 바꾸는 전환점이 될 것입니다. 미래 과학자들의 담대한 첫걸음을 응원하며, ‘STAR 멘토십 연구 프로그램’을 기쁜 마음으로 추천합니다.</p>
+          <p class="sign">하나고등학교 교장 박하식</p>
+        </details>
+      </div>
+    </div>
+    <div class="endorse">
+      <div class="who">
+        <img src="img/jung-jintaek.jpg" alt="고려대학교 제20대 총장 정진택" loading="lazy" width="638" height="748">
+        <div><b>정진택</b><span>고려대학교 제20대 총장</span></div>
+      </div>
+      <div class="letter">
+        <h3>점수가 아니라 과정이 실력을 말하는 시대</h3>
+          <p>얼마 전 치러진 2027학년도 수학능력시험은 우리 교육제도에 무거운 질문을 남겼습니다. 스마트안경과 초소형 카메라처럼 AI를 이용한 부정행위를 막기 위해 온 나라가 긴장했고, 실제로 시험장에서 적발된 사례도 나왔습니다. 시험이 끝나자마자 인공지능이 같은 문제를 몇 분만에 완벽하게 풀어냈다는 소식도 이어졌습니다.</p>
+          <p>이제 한 번의 시험 점수로 한 학생의 실력을 판단하는 수능의 문제점이 다시 수면에 올라왔습니다. 성실하게 준비한 대다수 학생에게는 안타까운 일이지만, 교육이 어떤 능력을 키워야 하는지 다시 묻게 하는 전환점이기도 합니다. 앞으로 대학과 사회가 평가하는 능력은, 성적과 같은 결과물 그 자체보다, 그 결과에 이르기까지 학생이 어떤 질문을 품고 누구와 함께 어떻게 헤쳐왔느냐는 과정일 것입니다.</p>
+        <details>
+          <summary>추천사 전문 읽기 →</summary>
+          <p>대학에서 오랫동안 학생과 연구자들과 생활하며, 저는 좋은 연구자는 강의실보다 연구실에서, 무엇보다 좋은 스승 곁에서 탄생한다는 것을 거듭 확인했습니다. 참된 스승은 정답을 알려 주는 사람이 아니라, 학생이 스스로 답을 찾아갈 수 있도록 옆에서 지켜보며 함께 걸어가는 멘토입니다.</p>
+          <p>STAR 멘토십은 바로 그런 만남의 기회를 학생들에게 열어 줍니다. 미국 대학에서 연구하는 한인 과학자와 교수님들이 소수의 학생과 분야별 연구 주제를 함께 정하고, 온라인 연구 미팅을 통해 토론하고, 궁극적으로는 현지 연구실에서 연구 체험을 이어 갑니다. 학생들은 강의실에서 얻을 수 없는 경험, 곧 연구자와 함께 생각하고 부딪히며 쌓은 과정을 자기 것으로 체득하게 됩니다.</p>
+          <p>인공지능이 정답을 대신 내어주는 시대일수록, 스스로 묻고 끝까지 탐구해 본 경험은 누구도 대신할 수 없는 실력이 될 것입니다. 미래 과학기술을 이끌 꿈을 가진 학생들에게 STAR 멘토십을 자신 있게 추천합니다.</p>
+          <p class="sign">고려대학교 제20대 총장 정진택</p>
+        </details>
+      </div>
+    </div>
+    </div>
+  </section>
+
   <section class="st-sec alt" id="topics">
     <div class="st-wrap">
       <span class="st-kicker">OPEN LECTURE</span>
