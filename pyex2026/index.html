@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PYEX 2026 국제포럼 — Youth Without Borders, 국경을 넘는 청년 AI 교육 | 티움</title>
+  <meta name="description" content="2026년 11월 22~24일, 태평양아시아협회와 사단법인 티움이 아시아·아프리카 8개국 대학·기관과 함께 연 PYEX 2026 국제포럼. 중앙대학교 서울 서밋과 국회 포럼, 서울 공동선언, PYEX Youth AI Alliance." />
+  <meta property="og:type"        content="website" />
+  <meta property="og:locale"      content="ko_KR" />
+  <meta property="og:site_name"   content="사단법인 티움" />
+  <meta property="og:title"       content="PYEX 2026 국제포럼 — Youth Without Borders" />
+  <meta property="og:description" content="8개국 대학·기관이 서울에 모여 청년 AI 교육 협력을 함께 설계하고, 서울 공동선언에 서명했습니다." />
+  <meta property="og:image"       content="https://tieum.org/pyex2026/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url"         content="https://tieum.org/pyex2026/" />
+  <link rel="canonical" href="https://tieum.org/pyex2026/" />
+  <meta name="twitter:card"       content="summary_large_image" />
+  <link rel="icon" type="image/png" href="../assets/images/tieum-icon-192.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/tieum-icon-32.png" />
+  <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=65" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    .px { --gold:#F5A623; --navy:#0f2848; --blue:#1B4F8A; --ink:#1a1a2e; --muted:#5b6475; --line:#e2e8f0; --soft:#f7f9fc; color:var(--ink); }
+    .px * { box-sizing:border-box; }
+    .px-wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
+
+    /* 히어로 */
+    .px-hero { position:relative; overflow:hidden; background:var(--navy); color:#fff; }
+    .px-hero > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 40%; }
+    .px-hero::after { content:""; position:absolute; inset:0; background:linear-gradient(100deg, rgba(10,30,56,.95) 0%, rgba(10,30,56,.84) 46%, rgba(10,30,56,.40) 100%); }
+    .px-hero .px-wrap { position:relative; z-index:1; padding-top:150px; padding-bottom:86px; }
+    .px-badge { display:inline-flex; align-items:center; gap:8px; border:1px solid rgba(245,166,35,.55); background:rgba(245,166,35,.12); color:#ffd27a; border-radius:999px; padding:6px 16px; font-size:.82rem; font-weight:700; letter-spacing:.02em; }
+    .px-hero .eng { display:block; margin-top:22px; font-size:clamp(1rem,1.8vw,1.2rem); font-weight:700; letter-spacing:.06em; color:rgba(255,255,255,.72); }
+    .px-hero h1 { margin:8px 0 18px; font-size:clamp(1.9rem,4.4vw,3.05rem); font-weight:800; line-height:1.3; letter-spacing:-.035em; }
+    .px-hero h1 em { font-style:normal; color:#ffd27a; }
+    .px-lede { max-width:640px; font-size:1.06rem; line-height:1.8; color:rgba(255,255,255,.86); }
+    .px-chips { display:flex; flex-wrap:wrap; gap:8px; margin:26px 0 30px; }
+    .px-chips span { background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.2); border-radius:999px; padding:7px 15px; font-size:.86rem; }
+    .px-chips b { color:#ffd27a; }
+    .px-cta { display:flex; flex-wrap:wrap; gap:12px; }
+    .px-btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; border-radius:10px; padding:15px 24px; font-weight:700; font-size:1rem; text-decoration:none; transition:transform .2s, box-shadow .2s, background .2s; }
+    .px-btn:hover { transform:translateY(-2px); }
+    .px-btn-gold { background:var(--gold); color:#1a1a2e; box-shadow:0 10px 26px rgba(245,166,35,.32); }
+    .px-btn-line { border:1.5px solid rgba(255,255,255,.55); color:#fff; }
+    .px-btn-line:hover { background:rgba(255,255,255,.1); }
+    .px-btn-navy { background:var(--navy); color:#fff; }
+    .px-org { margin-top:34px; font-size:.84rem; color:rgba(255,255,255,.66); }
+    .px-org b { color:rgba(255,255,255,.92); font-weight:600; }
+
+    /* 숫자 */
+    .px-stats { background:#fff; border-bottom:1px solid var(--line); }
+    .px-stats .px-wrap { display:grid; grid-template-columns:repeat(4,1fr); }
+    .px-stat { padding:30px 12px; text-align:center; border-right:1px solid var(--line); }
+    .px-stat:last-child { border-right:0; }
+    .px-stat b { display:block; font-size:clamp(1.6rem,3vw,2.2rem); font-weight:900; color:var(--blue); letter-spacing:-.03em; }
+    .px-stat span { color:var(--muted); font-size:.9rem; }
+
+    /* 섹션 공통 */
+    .px-sec { padding:84px 0; }
+    .px-sec.alt { background:var(--soft); }
+    .px-kicker { display:block; color:var(--blue); font-size:.8rem; font-weight:800; letter-spacing:.14em; margin-bottom:12px; }
+    .px-h2 { font-size:clamp(1.5rem,3vw,2.1rem); font-weight:800; letter-spacing:-.03em; line-height:1.38; margin:0 0 14px; }
+    .px-sub { color:var(--muted); line-height:1.8; max-width:720px; margin:0; }
+
+    /* 개요 */
+    .px-about { display:grid; grid-template-columns:1.1fr 1fr; gap:40px; margin-top:36px; align-items:start; }
+    .px-about p { line-height:1.9; color:#3b4456; margin:0 0 14px; }
+    .px-dl { margin:0; background:#fff; border:1px solid var(--line); border-radius:16px; padding:8px 26px; }
+    .px-dl div { display:grid; grid-template-columns:84px 1fr; gap:14px; padding:14px 0; border-bottom:1px solid var(--line); }
+    .px-dl div:last-child { border-bottom:0; }
+    .px-dl dt { font-weight:800; color:var(--blue); font-size:.9rem; }
+    .px-dl dd { margin:0; line-height:1.65; font-size:.94rem; }
+    .px-dl dd small { display:block; color:var(--muted); font-size:.84rem; }
+
+    /* 일정 */
+    .px-days { display:grid; gap:26px; margin-top:40px; }
+    .px-day { display:grid; grid-template-columns:1fr 1.05fr; background:#fff; border:1px solid var(--line); border-radius:20px; overflow:hidden; }
+    .px-day:nth-child(even) .ph { order:2; }
+    .px-day .ph { position:relative; min-height:280px; background:#dde3ec; }
+    .px-day .ph img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    .px-day .txt { padding:34px 36px; }
+    .px-day .when { display:inline-block; background:rgba(27,79,138,.1); color:var(--blue); font-weight:800; font-size:.82rem; border-radius:999px; padding:5px 13px; }
+    .px-day h3 { font-size:1.28rem; font-weight:800; letter-spacing:-.02em; margin:14px 0 6px; line-height:1.45; }
+    .px-day .where { color:var(--muted); font-size:.88rem; margin:0 0 14px; }
+    .px-day p { line-height:1.85; color:#3b4456; margin:0 0 10px; font-size:.96rem; }
+    .px-day ul { margin:6px 0 0; padding-left:18px; color:#3b4456; line-height:1.8; font-size:.94rem; }
+
+    /* 연합 네 갈래 */
+    .px-ways { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:40px; }
+    .px-way { background:#fff; border:1px solid var(--line); border-radius:16px; padding:28px 22px; }
+    .px-way .n { display:inline-flex; width:38px; height:38px; border-radius:50%; align-items:center; justify-content:center; background:rgba(245,166,35,.15); color:#b9740a; font-weight:800; margin-bottom:16px; }
+    .px-way h3 { font-size:1.1rem; font-weight:800; margin:0 0 8px; letter-spacing:-.02em; }
+    .px-way p { color:var(--muted); font-size:.92rem; line-height:1.75; margin:0; }
+    .px-quote { margin:40px 0 0; padding:30px 34px; border-left:4px solid var(--gold); background:#fff; border-radius:0 16px 16px 0; }
+    .px-quote p { margin:0; font-size:1.12rem; line-height:1.8; font-weight:700; color:var(--ink); letter-spacing:-.01em; }
+    .px-quote cite { display:block; margin-top:10px; font-style:normal; color:var(--muted); font-size:.88rem; }
+    .px-note { margin-top:18px; color:var(--muted); font-size:.92rem; line-height:1.8; }
+
+    /* 참가 기관 */
+    .px-orgs { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:36px; }
+    .px-orgc { background:#fff; border:1px solid var(--line); border-radius:14px; padding:18px 20px; }
+    .px-orgc b { display:block; font-size:.8rem; letter-spacing:.06em; color:var(--blue); margin-bottom:6px; }
+    .px-orgc span { font-size:.95rem; line-height:1.6; }
+
+    /* 갤러리 */
+    .px-gal { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:36px; }
+    .px-gal button { padding:0; border:0; background:#dde3ec; border-radius:10px; overflow:hidden; cursor:zoom-in; aspect-ratio:4/3; }
+    .px-gal img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .35s; }
+    .px-gal button:hover img { transform:scale(1.04); }
+    .px-lb { position:fixed; inset:0; z-index:3000; background:rgba(8,16,30,.92); display:none; align-items:center; justify-content:center; padding:24px; }
+    .px-lb.open { display:flex; }
+    .px-lb figure { margin:0; max-width:1100px; width:100%; text-align:center; }
+    .px-lb img { max-width:100%; max-height:80vh; border-radius:8px; }
+    .px-lb figcaption { color:rgba(255,255,255,.85); margin-top:12px; font-size:.92rem; }
+    .px-lb .x, .px-lb .nv { position:absolute; background:rgba(255,255,255,.12); color:#fff; border:0; border-radius:50%; width:46px; height:46px; font-size:1.3rem; cursor:pointer; }
+    .px-lb .x { top:18px; right:18px; }
+    .px-lb .nv.p { left:16px; top:50%; transform:translateY(-50%); }
+    .px-lb .nv.n { right:16px; top:50%; transform:translateY(-50%); }
+
+    /* 언론 보도 */
+    .px-press-h { font-size:1.05rem; font-weight:800; margin:40px 0 14px; display:flex; align-items:center; gap:10px; }
+    .px-press-h small { color:var(--muted); font-weight:500; font-size:.85rem; }
+    .px-press { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+    .px-pc { display:flex; flex-direction:column; gap:10px; background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px 20px 18px; text-decoration:none; color:var(--ink); transition:border-color .2s, box-shadow .2s, transform .2s; }
+    .px-pc:hover { border-color:rgba(27,79,138,.45); box-shadow:0 10px 24px -14px rgba(15,40,72,.35); transform:translateY(-2px); }
+    .px-pc .tag { align-self:flex-start; font-size:.72rem; font-weight:800; border-radius:999px; padding:3px 10px; background:rgba(27,79,138,.1); color:var(--blue); }
+    .px-pc .tag.en { background:rgba(245,166,35,.16); color:#a86c05; }
+    .px-pc .tag.uni { background:rgba(80,170,120,.15); color:#2f7d52; }
+    .px-pc .hl { font-weight:700; line-height:1.55; font-size:.97rem; }
+    .px-pc .ft { margin-top:auto; color:var(--muted); font-size:.84rem; display:flex; justify-content:space-between; gap:8px; }
+    .px-pc .ft b { color:var(--ink); font-weight:700; }
+    .px-pc .go { color:var(--blue); font-weight:700; white-space:nowrap; }
+
+    /* 다음 단계 */
+    .px-next { position:relative; overflow:hidden; border-radius:20px; background:var(--navy); color:#fff; display:grid; grid-template-columns:1.15fr 1fr; }
+    .px-next .txt { padding:44px 40px; }
+    .px-next h2 { font-size:clamp(1.35rem,2.6vw,1.8rem); font-weight:800; line-height:1.45; margin:16px 0 12px; letter-spacing:-.03em; }
+    .px-next p { color:rgba(255,255,255,.8); line-height:1.85; margin:0 0 12px; font-size:.96rem; }
+    .px-next .cap { display:inline-flex; background:rgba(245,166,35,.16); border:1px solid rgba(245,166,35,.5); color:#ffd27a; border-radius:999px; padding:6px 14px; font-weight:800; font-size:.86rem; }
+    .px-next .ph { position:relative; min-height:300px; }
+    .px-next .ph img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    .px-next .px-cta { margin-top:22px; }
+
+    .px-foot { background:#0b1f38; color:rgba(255,255,255,.62); font-size:.84rem; padding:34px 0; line-height:1.8; }
+    .px-foot a { color:rgba(255,255,255,.82); }
+
+    @media (max-width: 1000px) { .px-ways { grid-template-columns:repeat(2,1fr); } .px-press { grid-template-columns:repeat(2,1fr); } .px-gal { grid-template-columns:repeat(3,1fr); } }
+    @media (max-width: 860px) {
+      .px-about, .px-day, .px-next { grid-template-columns:1fr; }
+      .px-day:nth-child(even) .ph { order:0; }
+      .px-day .ph { min-height:220px; }
+      .px-next .ph { min-height:220px; order:-1; }
+      .px-orgs { grid-template-columns:1fr 1fr; }
+      .px-stats .px-wrap { grid-template-columns:repeat(2,1fr); }
+      .px-stat:nth-child(2) { border-right:0; }
+      .px-stat:nth-child(-n+2) { border-bottom:1px solid var(--line); }
+    }
+    @media (max-width: 600px) {
+      .px-wrap { padding:0 16px; }
+      .px-hero .px-wrap { padding-top:118px; padding-bottom:60px; }
+      .px-hero::after { background:linear-gradient(180deg, rgba(10,30,56,.82) 0%, rgba(10,30,56,.92) 100%); }
+      .px-btn { width:100%; }
+      .px-sec { padding:60px 0; }
+      .px-day .txt, .px-next .txt { padding:28px 22px; }
+      .px-ways, .px-press, .px-orgs { grid-template-columns:1fr; }
+      .px-gal { grid-template-columns:repeat(2,1fr); }
+      .px-dl div { grid-template-columns:1fr; gap:4px; }
+    }
+  </style>
+</head>
+<body>
+<header id="header">
+    <nav class="nav-container">
+      <a href="../index.html" class="logo">
+        <span class="logo-t">T</span><span class="logo-rest">IEUM</span>
+        <span class="logo-kr">티움</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li class="nav-item"><a href="../index.html#about">소개</a></li>
+        <li class="nav-item"><a href="../index.html#academy" class="active">아카데미</a></li>
+        <li class="nav-item"><a href="../index.html#outreach">아웃리치</a></li>
+        <li class="nav-item"><a href="../lms.html">러닝센터</a></li>
+        <li class="nav-item"><a href="../news.html">소식</a></li>
+        <li class="nav-item"><a href="../newsletter.html">뉴스레터</a></li>
+        <li class="nav-item"><a href="../index.html#support">후원</a></li>
+      </ul>
+      <a href="../index.html#support" class="btn-donate">후원하기</a>
+      <button class="hamburger" id="hamburger" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+</header>
+<script>if(window.self!==window.top){document.getElementById('header').style.display='none';}</script>
+
+<main class="px">
+
+  <!-- 히어로 -->
+  <section class="px-hero">
+    <img src="../assets/images/news/pyex2026-03.jpg" alt="" fetchpriority="high" />
+    <div class="px-wrap">
+      <span class="px-badge">국제 교육협력 · 2026년 11월 22~26일 개최</span>
+      <span class="eng">PYEX 2026 · YOUTH WITHOUT BORDERS</span>
+      <h1>국경을 넘는 청년,<br><em>AI로 함께 문제를 풉니다</em></h1>
+      <p class="px-lede">아시아·아프리카 8개국의 대학·기관 대표들이 서울에 모여, AI 시대에 청년들이 국경을 넘어 함께 배우고 지역의 문제를 푸는 길을 함께 설계했습니다. 그 약속은 <strong>&lsquo;국경 없는 청년 AI 교육에 관한 서울 공동선언&rsquo;</strong>으로 이어졌습니다.</p>
+      <div class="px-chips">
+        <span><b>11. 22.~26.</b> 서울</span>
+        <span>중앙대학교 서울 서밋 · 국회의원회관 포럼</span>
+        <span><b>8개국</b> 대학·기관 참가</span>
+      </div>
+      <div class="px-cta">
+        <a class="px-btn px-btn-gold" href="#alliance">PYEX Youth AI Alliance</a>
+        <a class="px-btn px-btn-line" href="#press">언론 보도 보기</a>
+      </div>
+      <p class="px-org">주최 <b>태평양아시아협회(PAS)</b> &nbsp;·&nbsp; 주관 <b>사단법인 티움</b> &nbsp;·&nbsp; 파트너 <b>중앙대학교 AI교육원</b></p>
+    </div>
+  </section>
+
+  <!-- 숫자 -->
+  <section class="px-stats" aria-label="PYEX 2026 한눈에 보기">
+    <div class="px-wrap">
+      <div class="px-stat"><b>8개국</b><span>참가 국가</span></div>
+      <div class="px-stat"><b>3일</b><span>만찬 · 서밋 · 국회 포럼</span></div>
+      <div class="px-stat"><b>4갈래</b><span>함께 설계한 협력의 길</span></div>
+      <div class="px-stat"><b>1개</b><span>서울 공동선언</span></div>
+    </div>
+  </section>
+
+  <!-- 개요 -->
+  <section class="px-sec">
+    <div class="px-wrap">
+      <span class="px-kicker">ABOUT</span>
+      <h2 class="px-h2">AI는 다리가 될 수도, 벽이 될 수도 있습니다</h2>
+      <div class="px-about">
+        <div>
+          <p>PYEX(Pacific Youth Exchange)는 태평양아시아협회가 이어 온 국제 청년 교류를 AI 시대에 맞게 다시 묻는 국제포럼입니다. 2026년에는 사단법인 티움이 주관을 맡아 &lsquo;Youth Without Borders &mdash; AI와 국제교류의 미래&rsquo;를 주제로 열었습니다.</p>
+          <p>AI는 청년들 사이에 다리를 놓을 수도, 새로운 벽을 세울 수도 있습니다. 위협과 기회를 가르는 것은 기술이 아니라 교육입니다. 그래서 이번 포럼은 완성된 계획을 발표하는 자리가 아니라, 참가국과 함께 협력 모델을 설계하는 자리로 꾸렸습니다.</p>
+          <p>나라마다 문제는 달랐지만 바람은 같았습니다. 학생들은 AI를 &lsquo;배워야 할 과목&rsquo;만이 아니라 자기 지역의 문제를 푸는 &lsquo;도구&rsquo;로 원했고, 자기 언어와 문화가 AI 시대에 설 자리를 잃지 않기를 바랐습니다.</p>
+        </div>
+        <dl class="px-dl">
+          <div><dt>행사명</dt><dd>PYEX 2026 국제포럼<small>Youth Without Borders: AI와 국제교류의 미래</small></dd></div>
+          <div><dt>기간</dt><dd>2026년 11월 22일(일) ~ 26일(목)<small>티움 주관 일정: 22일 만찬 · 23일 서울 서밋 · 24일 국회 포럼</small></dd></div>
+          <div><dt>장소</dt><dd>중앙대학교 대학원회의실(서울 서밋)<small>국회의원회관 제3세미나실(국제포럼)</small></dd></div>
+          <div><dt>주최·주관</dt><dd>태평양아시아협회(PAS) · 사단법인 티움</dd></div>
+          <div><dt>함께한 곳</dt><dd>중앙대학교 AI교육원(파트너) · 태재대학교<small>행사 운영 시넥스(SYNNEX)</small></dd></div>
+          <div><dt>참가</dt><dd>에티오피아 · 인도네시아 · 카자흐스탄 · 라오스 · 베트남 · 네팔 · 튀르키예 · 한국</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- 일정 -->
+  <section class="px-sec alt" id="program">
+    <div class="px-wrap">
+      <span class="px-kicker">PROGRAM</span>
+      <h2 class="px-h2">사흘 동안의 여정</h2>
+      <p class="px-sub">만찬에서 얼굴을 익히고, 대학에서 함께 설계하고, 국회에서 그 결과를 함께 선언했습니다.</p>
+      <div class="px-days">
+
+        <article class="px-day">
+          <div class="ph"><img src="../assets/images/news/pyex2026-01.jpg" alt="PYEX 2026 환영 만찬 — 각국 대표단과 교제하는 모습" loading="lazy" decoding="async" /></div>
+          <div class="txt">
+            <span class="when">11월 22일(일) 저녁</span>
+            <h3>각국 대표단 환영 만찬</h3>
+            <p class="where">광화문</p>
+            <p>각국 대표들과 인사를 나누고 서로의 교육 현장과 청년들의 이야기를 나눴습니다. 다음 날 함께 설계할 협력에 앞서 마음을 여는 자리였습니다.</p>
+          </div>
+        </article>
+
+        <article class="px-day">
+          <div class="ph"><img src="../assets/images/news/pyex2026-04.jpg" alt="PYEX 2026 서울 서밋 개회 — 중앙대학교 대학원회의실" loading="lazy" decoding="async" /></div>
+          <div class="txt">
+            <span class="when">11월 23일(월) 오전 · 오후</span>
+            <h3>태재대학교 방문과<br>중앙대학교 공동설계 서밋</h3>
+            <p class="where">태재대학교 · 중앙대학교 대학원회의실</p>
+            <p>오전에는 티움이 주선한 일정으로 태재대학교를 방문해 AI를 활용한 혁신 교육 사례를 들었습니다. 오후 서울 서밋은 박세현 중앙대학교 총장의 환영사로 문을 열었습니다.</p>
+            <ul>
+              <li>고봉익 이사장 비전 스피치 「AI 시대의 위협과 기회」</li>
+              <li>최주안 사무국장 &lsquo;PYEX Youth AI Alliance&rsquo; 제안</li>
+              <li>7개국 기관의 국가별 발표와 세 가지 질문의 공동설계 라운드</li>
+              <li>모든 참가 기관의 서울 공동선언 서명</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="px-day">
+          <div class="ph"><img src="../assets/images/news/pyex2026-15.jpg" alt="국회 포럼 — 공동설계 회의 결과를 발표하는 고봉익 이사장" loading="lazy" decoding="async" /></div>
+          <div class="txt">
+            <span class="when">11월 24일(화) 오후</span>
+            <h3>국회 국제포럼 — 결과 공유와<br>서울 공동선언 낭독</h3>
+            <p class="where">국회의원회관 제3세미나실</p>
+            <p>김범수 태평양아시아협회 회장이 좌장을 맡았습니다. 고봉익 이사장이 전날 공동설계 회의의 결과와 협력의 네 갈래 길을 발표했고, 이재성 중앙대학교 AI대학원·AI교육원 원장이 화답 발언으로 힘을 보탰습니다.</p>
+            <p>네팔과 에티오피아 대표의 사례 발표에 이어, 참가자들이 함께 공동선언문을 낭독했습니다.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 연합 -->
+  <section class="px-sec" id="alliance">
+    <div class="px-wrap">
+      <span class="px-kicker">PYEX YOUTH AI ALLIANCE</span>
+      <h2 class="px-h2">AI 전문가 몇 명이 아니라,<br>AI로 자기 지역의 문제를 푸는 청년을 함께</h2>
+      <p class="px-sub">서밋의 공동설계 라운드는 세 가지 질문으로 진행했습니다. AI로 가장 풀고 싶은 우리 지역의 문제는 무엇인가? 한국과 함께 가장 먼저 해 보고 싶은 것은 무엇인가? 이 협력을 이어 가려면 무엇이 필요한가? 그 답을 모아 협력의 네 갈래 길을 정리했습니다.</p>
+      <div class="px-ways">
+        <div class="px-way">
+          <span class="n">1</span>
+          <h3>함께 배웁니다</h3>
+          <p>온라인 공동 과정을 열고, 수료한 학생에게 공동 수료증과 디지털 배지를 드립니다. 학점 인정은 각 대학이 스스로 정합니다.</p>
+        </div>
+        <div class="px-way">
+          <span class="n">2</span>
+          <h3>함께 해결합니다</h3>
+          <p>한국 청년과 현지 학생이 한 팀이 되어 현지가 정한 문제를 AI로 풉니다. 결과물은 현지에서 실제로 쓰이는 도구여야 합니다.</p>
+        </div>
+        <div class="px-way">
+          <span class="n">3</span>
+          <h3>함께 연결됩니다</h3>
+          <p>배운 청년이 &lsquo;AI 서포터즈&rsquo;가 되어 다음 청년을 가르치고, 해마다 포럼에서 다시 만납니다.</p>
+        </div>
+        <div class="px-way">
+          <span class="n">4</span>
+          <h3>함께 남깁니다</h3>
+          <p>각국의 언어와 문화 자료를 AI에 담되, 그 데이터는 언제나 그 나라와 그 공동체의 것입니다.</p>
+        </div>
+      </div>
+      <blockquote class="px-quote">
+        <p>&ldquo;오늘 발표할 공동선언은 양해각서가 아닙니다. 참가자 모두가 이 길을 함께 설계하겠다는 약속입니다.&rdquo;</p>
+        <cite>고봉익 사단법인 티움 이사장 · 11월 24일 국회 포럼에서</cite>
+      </blockquote>
+      <p class="px-note">네 길의 원칙은 &lsquo;부담 없는 시작&rsquo;입니다. 첫 단계는 비용도 법적 의무도 없으며, 각 기관이 할 수 있는 만큼부터 시작해 신뢰가 쌓이는 만큼 깊어집니다.</p>
+    </div>
+  </section>
+
+  <!-- 참가 기관 -->
+  <section class="px-sec alt">
+    <div class="px-wrap">
+      <span class="px-kicker">PARTICIPANTS</span>
+      <h2 class="px-h2">서울 공동선언에 함께한 기관</h2>
+      <p class="px-sub">서명문 기준</p>
+      <div class="px-orgs">
+        <div class="px-orgc"><b>ETHIOPIA 에티오피아</b><span>하람베대학교</span></div>
+        <div class="px-orgc"><b>INDONESIA 인도네시아</b><span>인도네시아국립대학교(UI) · 가자마다대학교(UGM)</span></div>
+        <div class="px-orgc"><b>KAZAKHSTAN 카자흐스탄</b><span>투란대학교 · 둘라티대학교</span></div>
+        <div class="px-orgc"><b>LAOS 라오스</b><span>수파누봉대학교</span></div>
+        <div class="px-orgc"><b>VIETNAM 베트남</b><span>동나이기술대학교(DNTU)</span></div>
+        <div class="px-orgc"><b>NEPAL 네팔</b><span>네팔기자연맹(FNJ)</span></div>
+        <div class="px-orgc"><b>TÜRKIYE 튀르키예</b><span>Global Big Dream School · 소망의 탑 센터</span></div>
+        <div class="px-orgc"><b>KOREA 한국</b><span>남서울대학교 · 중앙대학교 AI교육원(파트너)</span></div>
+        <div class="px-orgc"><b>HOST 주최·주관</b><span>태평양아시아협회(PAS) · 사단법인 티움</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 갤러리 -->
+  <section class="px-sec" id="gallery">
+    <div class="px-wrap">
+      <span class="px-kicker">PHOTOS</span>
+      <h2 class="px-h2">현장 사진</h2>
+      <p class="px-sub">사진을 누르면 크게 볼 수 있습니다.</p>
+      <div class="px-gal" id="pxGal"></div>
+    </div>
+  </section>
+
+  <!-- 언론 보도 -->
+  <section class="px-sec alt" id="press">
+    <div class="px-wrap">
+      <span class="px-kicker">PRESS</span>
+      <h2 class="px-h2">언론 보도</h2>
+      <p class="px-sub">PYEX 2026은 국내 언론과 참가국 언론, 참가 대학의 공식 채널을 통해 소개되었습니다. 제목을 누르면 원문으로 이동합니다.</p>
+      <h3 class="px-press-h">국내 보도 <small>대학 소식 포함 4건</small></h3>
+      <div class="px-press">
+        <a class="px-pc" href="https://news.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=10&amp;CONTENTS_NO=&amp;SITE_NO=5&amp;BOARD_SEQ=1&amp;BOARD_CATEGORY_NO=&amp;P_TAB_NO=&amp;TAB_NO=&amp;BBS_SEQ=9892" target="_blank" rel="noopener">
+          <span class="tag uni">대학 소식</span>
+          <span class="hl">8개국 대학·기관 대표 한자리에… &lsquo;PYEX 2026 SEOUL SUMMIT&rsquo; 성료</span>
+          <span class="ft"><span><b>중앙대학교 CAU NEWS</b> · 2026.12.02</span><span class="go">원문 ↗</span></span>
+        </a>
+        <a class="px-pc" href="https://www.goodnews1.com/news/articleView.html?idxno=466641" target="_blank" rel="noopener">
+          <span class="tag">국내</span>
+          <span class="hl">개도국 AI 도약 해법 모색…&lsquo;PYEX 2026&rsquo; 국제포럼</span>
+          <span class="ft"><span><b>데일리굿뉴스</b> · 2026.11.25</span><span class="go">원문 ↗</span></span>
+        </a>
+        <a class="px-pc" href="https://www.daenews.co.kr/27101" target="_blank" rel="noopener">
+          <span class="tag">국내</span>
+          <span class="hl">AI 시대, 청년 교류도 국경 넘는다…글로벌 교육협력 모색</span>
+          <span class="ft"><span><b>동아경제신문</b> · 2026.11.23</span><span class="go">원문 ↗</span></span>
+        </a>
+        <a class="px-pc" href="https://www.m-economynews.com/news/article.html?no=73416" target="_blank" rel="noopener">
+          <span class="tag">국내</span>
+          <span class="hl">태평양아시아협회, &lsquo;PYEX 2026&rsquo; 연다…8개국 대학·기관과 AI 교육협력 논의</span>
+          <span class="ft"><span><b>M이코노미뉴스</b> · 2026.11.21</span><span class="go">원문 ↗</span></span>
+        </a>
+      </div>
+      <h3 class="px-press-h">해외 보도 <small>네팔 7건</small></h3>
+      <div class="px-press">
+        <a class="px-pc" href="https://redvoicenepal.com/youth-ai-alliance-for-climate-resilience-new-opportunities-for-nepal-south-korea-cooperation/" target="_blank" rel="noopener">
+          <span class="tag en">네팔 · 영문</span>
+          <span class="hl">Youth AI Alliance for Climate Resilience: New Opportunities for Nepal–South Korea Cooperation</span>
+          <span class="ft"><span><b>Red Voice Nepal</b> · 2026.12.03</span><span class="go">원문 ↗</span></span>
+        </a>
+        <a class="px-pc" href="https://kathmandupost.com/national/2026/11/30/nepali-journalists-forum-calls-for-youth-led-ai-innovation-at-seoul-summit" target="_blank" rel="noopener">
+          <span class="tag en">네팔 · 영문</span>
+          <span class="hl">Nepali journalists&rsquo; forum calls for youth-led AI innovation at Seoul summit</span>
+          <span class="ft"><span><b>The Kathmandu Post</b> · 2026.11.30</span><span class="go">원문 ↗</span></span>
+        </a>
+        <a class="px-pc" href="https://www.risingnepaldaily.com/news/89206" target="_blank" rel="noopener">
+          <span class="tag en">네팔 · 영문</span>
+          <span class="hl">Forum of Nepali Journalists calls for Youth AI Alliance in PYEX 2026 Seoul Summit</span>
+          <span class="ft"><span><b>The Rising Nepal</b> · 2026.11.30</span><span class="go">원문 ↗</span></span>
+        </a>
+        <a class="px-pc" href="https://english.nepalviews.com/2026/11/30/nepal-south-korea-explore-cooperation-to-use-ai-for-climate-resilience" target="_blank" rel="noopener">
+          <span class="tag en">네팔 · 영문</span>
+          <span class="hl">Nepal–South Korea explore cooperation to use AI for climate resilience</span>
+          <span class="ft"><span><b>Nepal Views</b> · 2026.11.30</span><span class="go">원문 ↗</span></span>
+        </a>
+        <a class="px-pc" href="https://www.nepalviews.com/story/428679/nepal-south-korea-collaborative-initiative-to-use-ai-in-climate-resilience" target="_blank" rel="noopener">
+          <span class="tag en">네팔 · 네팔어</span>
+          <span class="hl">기후 회복력에 AI를 쓰기 위한 네팔–한국 협력 구상 (네팔어판)</span>
+          <span class="ft"><span><b>Nepal Views</b> · 2026.11.30</span><span class="go">원문 ↗</span></span>
+        </a>
+        <a class="px-pc" href="https://dcnepal.com/2026/11/819244/" target="_blank" rel="noopener">
+          <span class="tag en">네팔 · 영문</span>
+          <span class="hl">Nepal&rsquo;s Voice on Youth-Led AI and Climate Resilience Resonates at PYEX 2026 Seoul Summit</span>
+          <span class="ft"><span><b>DC Nepal</b> · 2026.11.30</span><span class="go">원문 ↗</span></span>
+        </a>
+        <a class="px-pc" href="https://bisalnepal.com/news/41141" target="_blank" rel="noopener">
+          <span class="tag en">네팔 · 네팔어</span>
+          <span class="hl">PYEX 서울 서밋: AI를 통한 청년 역량 강화와 기후 회복력 강조 (네팔어)</span>
+          <span class="ft"><span><b>Bishal Nepal</b> · 2026.11.30</span><span class="go">원문 ↗</span></span>
+        </a>
+      </div>
+      <h3 class="px-press-h">참가 대학 공식 채널</h3>
+      <div class="px-press">
+        <a class="px-pc" href="https://t.me/harambeeuniversity/1219" target="_blank" rel="noopener">
+          <span class="tag uni">에티오피아 · 오로모어</span>
+          <span class="hl">하람베대학교, PYEX 2026 서울 공동선언 참여 소식</span>
+          <span class="ft"><span><b>Harambee University 공식 채널</b> · 2026.11</span><span class="go">원문 ↗</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 다음 단계 -->
+  <section class="px-sec">
+    <div class="px-wrap">
+      <div class="px-next">
+        <div class="txt">
+          <span class="cap">NEXT STEP · 2027년 1월부터</span>
+          <h2>선언에서 끝나지 않도록,<br>함께 다듬어 갑니다</h2>
+          <p>참가 기관들은 2027년 1월부터 석 달 동안 매달 한 번 온라인으로 모여 PYEX Youth AI Alliance 협력 모델을 함께 다듬고, 그 결과를 2027년 연례 포럼에서 나눌 예정입니다.</p>
+          <p>티움은 레바논, 폴란드, 네팔의 교육 현장에서 청년들과 함께해 온 AI 교육봉사 경험을 바탕으로 사무국과 교육 운영을 맡습니다.</p>
+          <div class="px-cta">
+            <a class="px-btn px-btn-gold" href="../news.html#news-pyex2026">전체 후기 읽기 →</a>
+            <a class="px-btn px-btn-line" href="../index.html#contact">협력·후원 문의</a>
+          </div>
+        </div>
+        <div class="ph"><img src="../assets/images/news/pyex2026-17.jpg" alt="서명된 공동선언문을 든 에티오피아 대표단" loading="lazy" decoding="async" /></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="px-lb" id="pxLb" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+  <button class="x" type="button" aria-label="닫기">&times;</button>
+  <button class="nv p" type="button" aria-label="이전 사진">&#8592;</button>
+  <figure><img alt="" /><figcaption></figcaption></figure>
+  <button class="nv n" type="button" aria-label="다음 사진">&#8594;</button>
+</div>
+
+<footer class="px-foot">
+  <div class="px-wrap">
+    PYEX 2026 국제포럼은 태평양아시아협회(PAS)가 주최하고 사단법인 티움이 주관했습니다.<br>
+    &copy; 2026 사단법인 티움(TIEUM) · 고유번호 454-82-00464 · 서울특별시 서초구 효령로 57길 3 ·
+    <a href="../index.html">티움 홈으로</a> · <a href="../privacy.html">개인정보 처리방침</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var P = [
+    ['01','환영 만찬 — 각국 대표단과의 교제 (11.22)'],
+    ['02','만찬 후 광화문에서 인도네시아 대표단과 함께'],
+    ['03','PYEX 2026 공동설계 그룹 출범 — 중앙대학교 서울 서밋 (11.23)'],
+    ['04','서울 서밋 개회 — 중앙대학교 대학원회의실'],
+    ['05','박세현 중앙대학교 총장 환영사'],
+    ['06','고봉익 이사장 비전 스피치 「AI 시대의 위협과 기회」'],
+    ['07','최주안 사무국장 PYEX Youth AI Alliance 제안'],
+    ['08','국가별 발표 — 에티오피아 하람베대학교'],
+    ['09','국가별 발표 — 네팔'],
+    ['10','국가별 발표 — 가자마다대학교 Suray Agung Nugroho 부학장'],
+    ['11','세 가지 질문으로 함께 설계한 공동설계 라운드'],
+    ['12','서울 공동선언에 서명하는 각국 대표단'],
+    ['13','선언문 합의 순서'],
+    ['14','참가 기관과의 기념 촬영'],
+    ['15','국회 포럼 — 공동설계 회의 결과 발표 (11.24)'],
+    ['16','이재성 중앙대학교 AI대학원·AI교육원 원장 화답 발언'],
+    ['17','서명된 공동선언문을 든 에티오피아 대표단'],
+    ['18','서명된 공동선언문을 든 참가 대표단']
+  ];
+  var src = function(n){ return '../assets/images/news/pyex2026-' + n + '.jpg'; };
+  var gal = document.getElementById('pxGal');
+  P.forEach(function(p, i){
+    var b = document.createElement('button');
+    b.type = 'button'; b.setAttribute('aria-label', p[1] + ' 크게 보기');
+    b.innerHTML = '<img src="' + src(p[0]) + '" alt="' + p[1] + '" loading="lazy" decoding="async">';
+    b.addEventListener('click', function(){ show(i); });
+    gal.appendChild(b);
+  });
+  var lb = document.getElementById('pxLb'), im = lb.querySelector('img'), cap = lb.querySelector('figcaption'), cur = 0, last = null;
+  function show(i){
+    cur = (i + P.length) % P.length;
+    im.src = src(P[cur][0]); im.alt = P[cur][1]; cap.textContent = P[cur][1] + '  (' + (cur+1) + '/' + P.length + ')';
+    if (!lb.classList.contains('open')) { last = document.activeElement; lb.classList.add('open'); lb.querySelector('.x').focus(); }
+  }
+  function close(){ lb.classList.remove('open'); if (last) last.focus(); }
+  lb.querySelector('.x').addEventListener('click', close);
+  lb.querySelector('.p').addEventListener('click', function(){ show(cur-1); });
+  lb.querySelector('.n').addEventListener('click', function(){ show(cur+1); });
+  lb.addEventListener('click', function(e){ if (e.target === lb) close(); });
+  document.addEventListener('keydown', function(e){
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(cur-1);
+    if (e.key === 'ArrowRight') show(cur+1);
+  });
+})();
+</script>
+<script src="../assets/js/main.js?v=7"></script>
+</body>
+</html>
