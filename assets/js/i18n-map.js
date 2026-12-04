@@ -1,5 +1,19 @@
 /* TIEUM KO→EN text-node translation map — auto-applied by i18n.js applyTextMap() */
 window.KO2EN = {
+ /* ── PYEX 2026 (2026-12-04) ── */
+ "PYEX 2026 국제포럼": "PYEX 2026 International Forum",
+ "🌏 2026.11 개최 — 8개국 대학·기관 · 서울 공동선언": "🌏 Held Nov 2026 — universities & institutions from 8 countries · Seoul Joint Declaration",
+ "태평양아시아협회가 주최하고 티움이 주관한 국제 청년 AI 교육 포럼. 중앙대학교 서울 서밋과 국회 포럼에서 8개국 대학·기관과 협력 모델을 함께 설계했습니다.": "An international youth AI education forum hosted by the Pacific Asia Society and organized by TIEUM. At the Seoul Summit at Chung-Ang University and a forum at the National Assembly, we designed a cooperation model with universities and institutions from eight countries.",
+ "PYEX Youth AI Alliance 공동설계": "Co-designing the PYEX Youth AI Alliance",
+ "국경 없는 청년 AI 교육에 관한 서울 공동선언": "Seoul Joint Declaration on Borderless Youth AI Education",
+ "2027년 1월부터 참가 기관과 협력 모델 구체화": "Refining the cooperation model with participating institutions from January 2027",
+ "8개국 대학·기관 대표 한자리에… 'PYEX 2026 SEOUL SUMMIT' 성료": "Leaders of universities and institutions from 8 countries meet — 'PYEX 2026 SEOUL SUMMIT' concludes",
+ "개도국 AI 도약 해법 모색…'PYEX 2026' 국제포럼": "'PYEX 2026' International Forum seeks ways for developing countries to leap ahead with AI",
+ "AI 시대, 청년 교류도 국경 넘는다…글로벌 교육협력 모색": "In the AI era, youth exchange crosses borders too — exploring global education cooperation",
+ "PYEX 2026 국내외 보도 12건 모아 보기 (네팔 언론·참가 대학 채널 포함)": "All 12 PYEX 2026 news reports in one place (incl. Nepali media and university channels)",
+ "중앙대학교 CAU NEWS": "Chung-Ang University CAU NEWS",
+ "동아경제신문": "Donga Economy News",
+ "전체 보기 →": "View All →",
  /* ── 이사 (2026-10-23 추가) ── */
  "정진택": "Chung Jin-taek",
  "총장": "President",

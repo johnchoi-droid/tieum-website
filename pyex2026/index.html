@@ -189,6 +189,11 @@
         <li class="nav-item"><a href="../index.html#support">후원</a></li>
       </ul>
       <a href="../index.html#support" class="btn-donate">후원하기</a>
+      <div class="lang-switcher">
+        <button class="lang-btn" data-lang="ko" aria-pressed="true" onclick="setLang('ko')">한국어</button>
+        <span class="lang-sep">|</span>
+        <button class="lang-btn" data-lang="en" aria-pressed="false" onclick="setLang('en')">English</button>
+      </div>
       <button class="hamburger" id="hamburger" aria-label="메뉴 열기">
         <span></span><span></span><span></span>
       </button>
@@ -515,7 +520,8 @@
   var lb = document.getElementById('pxLb'), im = lb.querySelector('img'), cap = lb.querySelector('figcaption'), cur = 0, last = null;
   function show(i){
     cur = (i + P.length) % P.length;
-    im.src = src(P[cur][0]); im.alt = P[cur][1]; cap.textContent = P[cur][1] + '  (' + (cur+1) + '/' + P.length + ')';
+    var c = (window.PX_CAPTIONS_LANG === 'en' && window.PX_CAP_EN) ? window.PX_CAP_EN[cur] : P[cur][1];
+    im.src = src(P[cur][0]); im.alt = c; cap.textContent = c + '  (' + (cur+1) + '/' + P.length + ')';
     if (!lb.classList.contains('open')) { last = document.activeElement; lb.classList.add('open'); lb.querySelector('.x').focus(); }
   }
   function close(){ lb.classList.remove('open'); if (last) last.focus(); }
@@ -531,6 +537,7 @@
   });
 })();
 </script>
+<script src="en.js?v=2"></script>
 <script src="../assets/js/main.js?v=7"></script>
 </body>
 </html>
