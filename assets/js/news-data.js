@@ -60,7 +60,7 @@ window.NEWS_POSTS = [
       <p>2기에는 <strong>리더십 코칭</strong>이 새로 생겼습니다. 강의가 아니라 훈련으로, 하루 계획 세우기와 관심 분야 정보 모으기 같은 생활 습관에서 시작해 도전하는 힘과 마음 관리까지 다룹니다.</p>
 
       <h4>함께하는 강사진</h4>
-      <p>조평세 박사, 정승인 대표, 최지혜 대표, 김형석 전 독립기념관장, 김수연·서응교 교수, 임진기 상임대표, 고봉익 이사장이 함께하며, 분야 강사는 계속 모시고 있습니다.</p>
+      <p>조평세 박사, 정승인 대표, 최지혜 대표, 김형석 전 독립기념관장, 함재봉 전 아산정책연구원장, 김수연·서응교 교수, 임진기 상임대표, 고봉익 이사장이 함께하며, 분야 강사는 계속 모시고 있습니다.</p>
 
       <p style="margin-top:24px;">자세한 과정 안내는 <a href="future-academy.html#fa2">미래아카데미 페이지</a>에서 볼 수 있습니다. 2기 지원은 <a href="https://forms.gle/avD5hpeuxzkZ794T7" target="_blank" rel="noopener"><strong>지원서(구글 폼)</strong></a>로 받습니다(12월 7일~28일). 문의는 <a href="mailto:johnchoi@tieum.org">johnchoi@tieum.org</a>로 보내 주세요.</p>
     `
