@@ -13,6 +13,59 @@ window.NEWS_POSTS = [
   /* 쌍핵각성 캠프 소식(news-camp1)은 2026-07 미개최 결정으로 숨김 —
      원문은 _archive/camp-ssanghaek-2026.html 에 보관 */
   {
+    id: 'news-fa2-recruit', pin: true, category: 'notice', categoryLabel: '공지',
+    title: '제2기 미래아카데미 협약 체결 — 12월 7일(월)부터 2기 모집',
+    summary: '재단법인 대한민국역사와미래와 사단법인 티움이 제2기 미래아카데미를 함께 열기 위한 공동업무협력협약을 맺었습니다. 2기는 2027년 1월 9일(토) 개강해 12주 동안 진행하며, 12월 7일(월)부터 참가자를 모집합니다.',
+    date: '2026.12.06', author: '티움 사무국', views: 0,
+    image: 'assets/images/news/fa2-agreement-06.jpg',
+    content: `
+      <p>재단법인 대한민국역사와미래(이사장 손병두)와 사단법인 티움(이사장 고봉익)이 <strong>제2기 미래아카데미</strong>를 함께 열기 위한 공동업무협력협약을 맺고, 기부약정서에도 함께 서명했습니다. 제1기에 이어 2기도 재단이 주최하고 티움이 주관합니다.</p>
+      <p style="margin:22px 0 6px;"><img src="assets/images/news/fa2-agreement-06.jpg" alt="공동업무협력협약서와 기부약정서를 들고 기념 촬영하는 양 기관 대표" style="width:100%;height:auto;border-radius:8px;border:1px solid #e2e8f0;" loading="lazy" decoding="async"></p>
+      <p style="margin:0 0 24px;font-size:13px;color:#718096;">공동업무협력협약서와 기부약정서를 함께 들고</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:24px 0 6px;">
+        <img src="assets/images/news/fa2-agreement-04.jpg" alt="협약서에 날인하는 모습" style="width:100%;height:100%;object-fit:cover;border-radius:8px;border:1px solid #e2e8f0;" loading="lazy" decoding="async">
+        <img src="assets/images/news/fa2-agreement-05.jpg" alt="협약서에 날인하는 모습" style="width:100%;height:100%;object-fit:cover;border-radius:8px;border:1px solid #e2e8f0;" loading="lazy" decoding="async">
+        <img src="assets/images/news/fa2-agreement-02.jpg" alt="협약서를 확인하며 날인하는 모습" style="width:100%;height:100%;object-fit:cover;border-radius:8px;border:1px solid #e2e8f0;" loading="lazy" decoding="async">
+        <img src="assets/images/news/fa2-agreement-03.jpg" alt="협약서에 날인하는 모습" style="width:100%;height:100%;object-fit:cover;border-radius:8px;border:1px solid #e2e8f0;" loading="lazy" decoding="async">
+      </div>
+      <p style="margin:0 0 24px;font-size:13px;color:#718096;">협약서와 기부약정서에 날인하는 양 기관</p>
+
+      <h4>제2기 한눈에 보기</h4>
+      <ul>
+        <li><strong>기간</strong> · 2027년 1월 9일(토) ~ 4월 3일(토), 12회 (2월 6일 설 연휴 휴강)</li>
+        <li><strong>시간·장소</strong> · 매주 토요일 오후 2~6시, 서울 (1기와 같은 장소. 개강식은 온드림 소사이어티)</li>
+        <li><strong>정원</strong> · 24명(분야별 4명) 기준, 지원자가 많으면 30명까지</li>
+        <li><strong>수강료</strong> · 10만원</li>
+      </ul>
+
+      <h4>모집·선발 일정</h4>
+      <ul>
+        <li><strong>12월 7일(월)</strong> · 모집 공고, 지원서 접수 시작</li>
+        <li><strong>12월 28일(월)</strong> · 접수 마감</li>
+        <li><strong>12월 28일(월) ~ 31일(목)</strong> · 인터뷰</li>
+        <li><strong>2027년 1월 4일(월)</strong> · 합격 발표</li>
+        <li><strong>1월 9일(토)</strong> · 개강</li>
+      </ul>
+      <p>지원서와 함께 서면 사전질문(지원 동기, 관심 분야와 그 안에서 보는 문제, 나의 삶의 기준 · 문항당 500자 내외)을 받고, 이어 화상 인터뷰를 합니다. 지원자 모두에게 같은 질문을 드립니다.</p>
+
+      <h4>2기는 이렇게 진행합니다</h4>
+      <p>미래아카데미는 수료할 때 어떤 리더가 되어 있을지, 12주 뒤 어떤 결과물을 내놓을지를 첫날 먼저 보여 드리고 시작합니다. 강의로 끝나지 않고, 디자인씽킹 팀 프로젝트로 실제 문제를 풀어 본 뒤 수료 후 멘토링으로 이어집니다.</p>
+      <ul>
+        <li><strong>Input Ⅰ · 기준을 세우다 (1~3회)</strong> — 인재상과 결과물, 변하지 않는 가치, AI 시대의 변화. 전원 3분 스피치로 서로를 알아 갑니다.</li>
+        <li><strong>Input Ⅱ · 분야를 채우다 (4~7회)</strong> — 법·제도, 교육·가정, 정치·외교안보, 경제·기업가정신, 문화·미디어, 시민사회·NGO 여섯 분야 현장 강의와 건국사 특강.</li>
+        <li><strong>Practice · 팀으로 부딪히다 (8~11회)</strong> — 관심 분야로 팀을 꾸려 실제 문제를 정하고 해법을 만듭니다. 1기보다 수준을 높인 디자인씽킹 프로젝트입니다.</li>
+        <li><strong>Output · 내면화 (12회)</strong> — 성과 공유회와 수료식. 팀 발표와 개인 1분 피칭.</li>
+        <li><strong>Network · 함께 새로워지다 (수료 후)</strong> — 멘토와 6개월 이상 만나며 배운 대로 살아 보고, 1·2기 동문 모임으로 이어집니다.</li>
+      </ul>
+      <p>2기에는 <strong>리더십 코칭</strong>이 새로 생겼습니다. 강의가 아니라 훈련으로, 하루 계획 세우기와 관심 분야 정보 모으기 같은 생활 습관에서 시작해 도전하는 힘과 마음 관리까지 다룹니다.</p>
+
+      <h4>함께하는 강사진</h4>
+      <p>조평세 박사, 정승인 대표, 최지혜 대표, 김형석 전 독립기념관장, 김수연·서응교 교수, 임진기 상임대표, 고봉익 이사장이 함께하며, 분야 강사는 계속 모시고 있습니다.</p>
+
+      <p style="margin-top:24px;">자세한 과정 안내는 <a href="future-academy.html#fa2">미래아카데미 페이지</a>에서 볼 수 있습니다. 지원서 접수 링크는 12월 7일(월) 모집 공고와 함께 안내해 드리겠습니다. 문의는 <a href="mailto:johnchoi@tieum.org">johnchoi@tieum.org</a>로 보내 주세요.</p>
+    `
+  },
+  {
     id: 'news-pyex2026', pin: true, category: 'notice', categoryLabel: '공지',
     title: '국경을 넘는 청년, AI로 함께 문제를 푼다 — 티움, 태평양아시아협회와 PYEX 2026 공동 주최',
     summary: '11월 22~24일, 티움이 태평양아시아협회와 함께 PYEX 2026을 주최했습니다. 아시아·아프리카 8개국 대표단과 청년 AI 교육 협력 모델 ‘PYEX Youth AI Alliance’를 함께 설계하고, 서울 공동선언에 서명한 뒤 국회에서 함께 낭독했습니다.',

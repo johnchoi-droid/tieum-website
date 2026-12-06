@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" href="../assets/images/tieum-icon-192.png" />
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/tieum-icon-32.png" />
   <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png" />
-  <link rel="stylesheet" href="../assets/css/style.css?v=65" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=66" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -128,6 +128,13 @@
     .st-research .by { margin-top:14px; font-size:.82rem; color:rgba(255,255,255,.6); }
 
     /* 문의 */
+    .st-press-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:14px; margin-top:32px; }
+    .st-press { display:flex; flex-direction:column; gap:14px; background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; text-decoration:none; color:var(--ink); transition:transform .18s ease,border-color .18s ease; }
+    .st-press:hover { transform:translateY(-3px); border-color:var(--gold); }
+    .st-press .h { font-weight:700; line-height:1.55; flex:1; }
+    .st-press .f { font-size:.82rem; color:var(--muted); display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+    .st-press .f b { color:var(--ink); }
+    .st-press .go { margin-left:auto; color:#b7790a; font-weight:700; }
     .st-contact { display:flex; flex-wrap:wrap; gap:18px 40px; align-items:center; justify-content:space-between; border-top:1px solid var(--line); padding-top:36px; }
     .st-contact p { margin:4px 0; color:var(--muted); font-size:.92rem; line-height:1.7; }
     .st-contact strong { color:var(--ink); }
@@ -386,8 +393,22 @@
     </div>
   </section>
 
+  <!-- 언론 보도 -->
+  <section class="st-sec alt" id="press">
+    <div class="st-wrap">
+      <span class="st-kicker">PRESS</span>
+      <h2 class="st-h2">언론에 소개된 STAR 멘토십</h2>
+      <div class="st-press-grid">
+        <a class="st-press" href="https://n.news.naver.com/mnews/article/008/0005448959?sid=101" target="_blank" rel="noopener"><span class="h">美과학계가 인정한 한인교수들, 스타멘토로 한국 청소년 직접지도</span><span class="f"><b>머니투데이</b> · 2026.11.23<span class="go">기사 보기 ↗</span></span></a>
+        <a class="st-press" href="https://view.asiae.co.kr/article/2026112412113527332" target="_blank" rel="noopener"><span class="h">美 한인 교수들이 고교생 연구 지도…STAR 멘토십 참가자 모집</span><span class="f"><b>아시아경제</b> · 2026.11.24<span class="go">기사 보기 ↗</span></span></a>
+        <a class="st-press" href="https://www.sidae.com/article/2026112411093046373" target="_blank" rel="noopener"><span class="h">재미 한인 과학자, 고교생 20명 연구 지도</span><span class="f"><b>시대신문</b> · 2026.11.24<span class="go">기사 보기 ↗</span></span></a>
+        <a class="st-press" href="https://supple.kr/news/cmx48zy4zpbjbkwp88kezoapm" target="_blank" rel="noopener"><span class="h">티움, 고교생 대상 미국 한인석학 특별한 강의 'Star오픈 특강'</span><span class="f"><b>머니투데이</b> · 2026.12.01<span class="go">기사 보기 ↗</span></span></a>
+      </div>
+    </div>
+  </section>
+
   <!-- 설명회·문의 -->
-  <section class="st-sec" style="padding-top:0">
+  <section class="st-sec">
     <div class="st-wrap">
       <div class="st-contact">
         <div>

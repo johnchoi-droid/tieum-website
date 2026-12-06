@@ -17,7 +17,7 @@
   <link rel="icon" type="image/png" href="assets/images/tieum-icon-192.png" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/images/tieum-icon-32.png" />
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
-  <link rel="stylesheet" href="assets/css/style.css?v=65" />
+  <link rel="stylesheet" href="assets/css/style.css?v=66" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -139,6 +139,37 @@
     }
     .fa-ov-label { font-size: .75rem; color: var(--text-3); font-weight: 700; margin-bottom: 4px; text-transform: uppercase; letter-spacing: .05em; }
     .fa-ov-value { font-size: .92rem; color: var(--text); font-weight: 600; }
+
+    /* 제2기 모집 */
+    .fa2 { background: linear-gradient(135deg,#0f3460 0%,#16213e 100%); color: #fff; border-radius: 16px; padding: 26px 24px; margin-bottom: 36px; scroll-margin-top: 90px; }
+    .fa2-badge { display: inline-block; background: #F5A623; color: #1a1a2e; font-weight: 800; font-size: .76rem; border-radius: 999px; padding: 4px 12px; }
+    .fa2 h2 { font-size: 1.35rem; font-weight: 800; margin: 12px 0 8px; letter-spacing: -.02em; line-height: 1.4; }
+    .fa2 p { font-size: .92rem; line-height: 1.8; color: rgba(255,255,255,.85); margin: 0; }
+    .fa2-photo { margin: 18px 0 4px; border-radius: 12px; overflow: hidden; }
+    .fa2-photo img { display: block; width: 100%; height: auto; }
+    .fa2-cap { font-size: .78rem; color: rgba(255,255,255,.6); margin: 0 0 18px; }
+    .fa2-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 18px 0; }
+    .fa2-facts div { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); border-radius: 10px; padding: 11px 14px; }
+    .fa2-facts b { display: block; font-size: .72rem; color: #ffce85; letter-spacing: .04em; margin-bottom: 3px; }
+    .fa2-facts span { font-size: .88rem; font-weight: 600; line-height: 1.55; }
+    .fa2-steps { list-style: none; padding: 0; margin: 18px 0; display: grid; grid-template-columns: repeat(5,1fr); gap: 6px; }
+    .fa2-steps li { background: rgba(255,255,255,.06); border-radius: 10px; padding: 10px 8px; text-align: center; font-size: .8rem; line-height: 1.45; color: rgba(255,255,255,.8); }
+    .fa2-steps li strong { display: block; color: #fff; font-size: .9rem; }
+    .fa2-steps li.on { background: #F5A623; color: #1a1a2e; }
+    .fa2-steps li.on strong { color: #1a1a2e; }
+    .fa2-flow { list-style: none; padding: 0; margin: 14px 0 0; display: flex; flex-direction: column; gap: 6px; }
+    .fa2-flow li { font-size: .88rem; line-height: 1.65; color: rgba(255,255,255,.85); padding-left: 14px; border-left: 3px solid #F5A623; }
+    .fa2-flow li b { color: #fff; }
+    .fa2 h3 { font-size: .98rem; font-weight: 800; margin: 22px 0 6px; color: #fff; }
+    .fa2-cta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 22px; }
+    .fa2-btn { display: inline-block; background: #F5A623; color: #1a1a2e; font-weight: 800; font-size: .9rem; border-radius: 999px; padding: 10px 20px; text-decoration: none; }
+    .fa2-btn.ghost { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.4); }
+    .fa2-note { font-size: .8rem !important; color: rgba(255,255,255,.62) !important; margin-top: 12px !important; }
+    @media (max-width: 640px) {
+      .fa2 { padding: 22px 18px; }
+      .fa2-facts { grid-template-columns: 1fr; }
+      .fa2-steps { grid-template-columns: 1fr 1fr; }
+    }
 
     /* 가치 그리드 */
     .fa-value-grid {
@@ -412,7 +443,7 @@
           <ul>
             <li><a href="index.html#academy">프로그램 소개</a></li>
             <li><a href="index.html#future-makers">TFM Academy</a></li>
-            <li><a href="index.html#future-academy">제1기 미래아카데미</a></li>
+            <li><a href="index.html#future-academy">미래아카데미 2기 <span style="color:#F5A623;font-size:.75em;font-weight:700">모집</span></a></li>
             <li><a href="star/">STAR 오픈 특강 <span style="color:#F5A623;font-size:.75em;font-weight:700">모집</span></a></li>
             <li><a href="pyex2026/">PYEX 2026 국제포럼</a></li>
             <li><a href="teaching.html">교수학습법</a></li>
@@ -491,6 +522,51 @@
   </div>
 
   <div class="fa-body">
+
+    <!-- 제2기 모집 (2026-12-06) -->
+    <section class="fa2" id="fa2">
+      <span class="fa2-badge">제2기 모집 · 12월 7일(월) 접수 시작</span>
+      <h2>제2기 미래아카데미, 2027년 1월 9일 개강합니다</h2>
+      <p>재단법인 대한민국역사와미래와 사단법인 티움이 제2기 미래아카데미를 함께 열기 위한 공동업무협력협약을 맺었습니다. 2기는 수료할 때 어떤 리더가 되어 있을지, 12주 뒤 어떤 결과물을 내놓을지를 첫날 먼저 보여 드리고 시작합니다. 강의로 끝나지 않고, 디자인씽킹 팀 프로젝트로 실제 문제를 풀어 본 뒤 수료 후 멘토링으로 이어집니다.</p>
+      <div class="fa2-photo"><img src="assets/images/news/fa2-agreement-06.jpg" alt="제2기 미래아카데미 공동업무협력협약서와 기부약정서를 들고 기념 촬영하는 양 기관 대표" loading="lazy" decoding="async" width="1400" height="1050"></div>
+      <p class="fa2-cap">제2기 미래아카데미 공동업무협력협약 체결</p>
+
+      <div class="fa2-facts">
+        <div><b>기간</b><span>2027.1.9(토) ~ 4.3(토) · 12회<br>2/6 설 연휴 휴강</span></div>
+        <div><b>시간·장소</b><span>매주 토요일 오후 2~6시 · 서울<br>(1기와 같은 장소)</span></div>
+        <div><b>정원</b><span>24명(분야별 4명) 기준<br>지원자가 많으면 30명까지</span></div>
+        <div><b>수강료</b><span>10만원</span></div>
+      </div>
+
+      <h3>모집·선발 일정</h3>
+      <ol class="fa2-steps">
+        <li class="on"><strong>12/7(월)</strong>접수 시작</li>
+        <li><strong>12/28(월)</strong>접수 마감</li>
+        <li><strong>12/28~31</strong>인터뷰</li>
+        <li><strong>1/4(월)</strong>합격 발표</li>
+        <li><strong>1/9(토)</strong>개강</li>
+      </ol>
+      <p>지원서와 함께 서면 사전질문(지원 동기, 관심 분야와 그 안에서 보는 문제, 나의 삶의 기준 · 문항당 500자 내외)을 받고, 이어 화상 인터뷰를 합니다.</p>
+
+      <h3>12주 흐름</h3>
+      <ul class="fa2-flow">
+        <li><b>Input Ⅰ · 기준을 세우다 (1~3회)</b> — 인재상과 결과물, 변하지 않는 가치, AI 시대의 변화. 전원 3분 스피치로 서로를 알아 갑니다.</li>
+        <li><b>Input Ⅱ · 분야를 채우다 (4~7회)</b> — 법·제도, 교육·가정, 정치·외교안보, 경제·기업가정신, 문화·미디어, 시민사회·NGO 여섯 분야 현장 강의와 건국사 특강.</li>
+        <li><b>Practice · 팀으로 부딪히다 (8~11회)</b> — 관심 분야로 팀을 꾸려 실제 문제를 정하고 해법을 만듭니다.</li>
+        <li><b>Output · 내면화 (12회)</b> — 성과 공유회·수료식, 팀 발표와 개인 1분 피칭.</li>
+        <li><b>Network · 함께 새로워지다 (수료 후)</b> — 멘토와 6개월 이상 만나며 배운 대로 살아 보고, 1·2기 동문 모임으로 이어집니다.</li>
+      </ul>
+      <p style="margin-top:14px;"><strong style="color:#fff;">새로 생긴 리더십 코칭</strong> — 강의가 아니라 훈련입니다. 하루 계획 세우기, 관심 분야 정보 모으기 같은 생활 습관에서 시작해 도전하는 힘과 마음 관리까지 다룹니다.</p>
+
+      <h3>함께하는 강사진</h3>
+      <p>조평세 박사 · 정승인 대표 · 최지혜 대표 · 김형석 전 독립기념관장 · 김수연 교수 · 서응교 교수 · 임진기 상임대표 · 고봉익 이사장, 그리고 분야 강사를 계속 모시고 있습니다.</p>
+
+      <div class="fa2-cta">
+        <a class="fa2-btn" href="news.html#news-fa2-recruit">협약·모집 소식 보기</a>
+        <a class="fa2-btn ghost" href="mailto:johnchoi@tieum.org?subject=%EC%A0%9C2%EA%B8%B0%20%EB%AF%B8%EB%9E%98%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8%20%EB%AC%B8%EC%9D%98">문의하기</a>
+      </div>
+      <p class="fa2-note">지원서 접수 링크는 12월 7일(월) 모집 공고와 함께 이곳에 안내해 드립니다. 일정과 강사는 사정에 따라 바뀔 수 있습니다.</p>
+    </section>
 
     <!-- 프로그램 소개 -->
     <div class="fa-section">

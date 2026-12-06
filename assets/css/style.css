@@ -7157,6 +7157,7 @@ select.lf-input { background: #fff; cursor: pointer; }
 .cat-yp{background:rgba(80,200,140,.16);color:#86e0b0}
 .cat-fa{background:rgba(160,140,235,.18);color:#c3b5ff}
 .cat-px{background:rgba(80,190,220,.18);color:#8fdcf0}
+.cat-st{background:rgba(245,110,90,.18);color:#ffb3a3}
 .press-headline{color:#f3f6fb;font-size:.98rem;font-weight:600;line-height:1.5;flex:1}
 .press-foot{font-size:.8rem;color:rgba(255,255,255,.6);display:flex;align-items:center;flex-wrap:wrap;gap:6px;
   border-top:1px solid rgba(255,255,255,.10);padding-top:10px}
