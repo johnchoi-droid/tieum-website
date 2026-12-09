@@ -105,35 +105,11 @@
   
 <!-- ===== NAVIGATION ===== -->
   <header id="header">
-    <nav class="nav-container">
-      <a href="index.html" class="logo">
-        <span class="logo-t">T</span><span class="logo-rest">IEUM</span>
-        <span class="logo-kr">티움</span>
-      </a>
-      <ul class="nav-links" id="navLinks">
-        <li class="nav-item"><a href="#about"    data-i18n="nav.about">소개</a></li>
-        <li class="nav-item"><a href="#academy"  data-i18n="nav.academy">아카데미</a></li>
-        <li class="nav-item"><a href="#outreach" data-i18n="nav.outreach">아웃리치</a></li>
-        <li class="nav-item"><a href="lms.html" data-i18n="nav.lms">러닝센터</a></li>
-        <li class="nav-item"><a href="news.html" data-i18n="nav.news">소식</a></li>
-        <li class="nav-item"><a href="newsletter.html" data-i18n="nav.newsletter">뉴스레터</a></li>
-        <li class="nav-item"><a href="#support"  data-i18n="nav.support">후원</a></li>
-      </ul>
-      <button class="btn-membership" id="btnMembership" onclick="openMembershipModal()" data-i18n="nav.membership">멤버십 가입</button>
-      <a href="#support" class="btn-donate" data-i18n="nav.donate">후원하기</a>
-      <div class="lang-switcher">
-        <button class="lang-btn" data-lang="ko" aria-pressed="true" onclick="setLang('ko')">한국어</button>
-        <span class="lang-sep">|</span>
-        <button class="lang-btn" data-lang="en" aria-pressed="false" onclick="setLang('en')">English</button>
-      </div>
-      <button class="hamburger" id="hamburger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="megaPanel">
-        <span></span><span></span><span></span>
-      </button>
-    </nav>
+    <nav class="nav-container" id="siteNav" aria-label="주 메뉴"></nav>
 
     <!-- ===== MEGA MENU — 내용은 assets/js/site-menu.js 한 곳에서 채웁니다 ===== -->
     <div class="mega-panel" id="megaPanel"></div>
-    <script src="assets/js/site-menu.js?v=2"></script>
+    <script src="assets/js/site-menu.js?v=3"></script>
   </header>
 
   
@@ -1531,128 +1507,11 @@
   </section>
 
   <!-- ===== FOOTER ===== -->
-  <footer id="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="index.html" class="footer-logo">
-            <span class="logo-t">T</span><span class="logo-rest">IEUM</span>
-          </a>
-          <p class="footer-tagline" data-i18n="foot.tagline">인공지능 시대의 교육 혁신</p>
-          <p class="footer-slogan">The bridge that connects the joy of learning.</p>
-          <p class="footer-desc" data-i18n="foot.desc">
-            사단법인 티움은 AI 기술과 교육의 가치를 연결하여
-            다음 세대를 세우는 비영리 교육 기관입니다.
-          </p>
-          <div class="social-links">
-            <a href="https://www.youtube.com/@%EC%82%AC%ED%8B%B0%EC%9B%80TIEUM" target="_blank" rel="noopener" aria-label="유튜브">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3.01 3.01 0 00-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3.01 3.01 0 00.5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3.01 3.01 0 002.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3.01 3.01 0 002.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.75 15.5V8.5l6.25 3.5-6.25 3.5z"/></svg>
-            </a>
-            <a href="https://www.instagram.com/tieum_official/" target="_blank" rel="noopener" aria-label="인스타그램">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8 0 3.2 0 3.6-.1 4.8-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1-3.2 0-3.6 0-4.8-.1-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.3 2.2 12c0-3.2 0-3.6.1-4.8C2.4 3.9 4 2.3 7.2 2.3c1.2-.1 1.6-.1 4.8-.1zm0-2.2C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12c0 3.3 0 3.7.1 4.9.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24c3.3 0 3.7 0 4.9-.1 4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9 0-3.3 0-3.7-.1-4.9-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4A6.2 6.2 0 0012 5.8zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.44 1.44 0 100 2.88 1.44 1.44 0 000-2.88z"/></svg>
-            </a>
-            <a href="https://blog.naver.com/tieum0421" target="_blank" rel="noopener" aria-label="네이버 블로그">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.273 12.845L7.376 0H0v24h7.727V11.155L16.624 24H24V0h-7.727z"/></svg>
-            </a>
-          </div>
-        </div>
-        <div class="footer-links">
-          <h4 data-i18n="foot.h1">소개</h4>
-          <ul>
-            <li><a href="#about" data-i18n="foot.f1.l1">티움이란</a></li>
-            <li><a href="#vision" data-i18n-html="foot.f1.l2">비전 &amp; 미션</a></li>
-            <li><a href="#greeting" data-i18n="foot.f1.l3">이사장 인사말</a></li>
-            <li><a href="#team" data-i18n="foot.f1.l4">함께하는 사람들</a></li>
-            <li><a href="#history" data-i18n="foot.f1.l5">연혁</a></li>
-            <li><a href="#partners" data-i18n="foot.f1.l6">함께하는 곳</a></li>
-          </ul>
-        </div>
-        <div class="footer-links">
-          <h4 data-i18n="foot.h2">프로그램</h4>
-          <ul>
-            <li><a href="#future-makers" data-i18n="foot.f2.l1">TFM Academy</a></li>
-            <li><a href="#teaching" data-i18n="foot.f2.l2">교수학습법</a></li>
-            <li><a href="#research" data-i18n-html="foot.f2.l3">연구 &amp; 데이터</a></li>
-            <li><a href="#global" data-i18n="foot.f2.l4">글로벌 아웃리치</a></li>
-            <li><a href="#vision-camp" data-i18n="foot.f2.l5">비전캠프</a></li>
-          </ul>
-        </div>
-        <div class="footer-links">
-          <h4 data-i18n-html="foot.h3">소식 &amp; 참여</h4>
-          <ul>
-            <li><a href="#news" data-i18n="foot.f3.l1">최신 소식</a></li>
-            <li><a href="#support" data-i18n="foot.f3.l2">정기 후원</a></li>
-            <li><a href="#support" data-i18n="foot.f3.l3">일시 후원</a></li>
-            <li><a href="#contact" data-i18n="foot.f3.l4">파트너십</a></li>
-            <li><a href="#contact" data-i18n="foot.f3.l5">자원봉사</a></li>
-            <li><a href="#contact" data-i18n="foot.f3.l6">문의하기</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p data-i18n-html="foot.copy">&copy; 2026 사단법인 티움(TIEUM). All rights reserved.</p>
-        <p data-i18n="foot.reg">고유번호: 454-82-00464 | 서울특별시 서초구 효령로 57길 3</p>
-        <p>
-          <a href="terms.html" style="color:inherit;opacity:.7;text-decoration:underline;" data-i18n="foot.terms">이용약관</a>
-          &nbsp;·&nbsp;
-          <a href="privacy.html" style="color:inherit;opacity:.7;text-decoration:underline;" data-i18n="foot.privacy">개인정보 처리방침</a>
-          &nbsp;·&nbsp;
-          <a href="copyright.html" style="color:inherit;opacity:.7;text-decoration:underline;" data-i18n="foot.copy2">저작권 보호 정책</a>
-          &nbsp;·&nbsp;
-          <button onclick="openEmailRefusalModal()" style="background:none;border:none;color:inherit;opacity:.7;text-decoration:underline;cursor:pointer;font-family:inherit;font-size:inherit;padding:0;" data-i18n="foot.email-ref">이메일무단수집거부</button>
-        </p>
-        <p class="footer-report">공익위반사항 제보 (법인세법 시행령 제39조) : <a href="https://www.acrc.go.kr" target="_blank" rel="noopener" title="국민권익위원회 (새 창)">국민권익위원회</a> · <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=13386&amp;cntntsId=109155" target="_blank" rel="noopener" title="국세청 탈세제보 (새 창)">국세청</a> · <a href="https://www.sciencecenter.go.kr" target="_blank" rel="noopener" title="국립과천과학관 (새 창)">국립과천과학관</a></p>
-      </div>
-    </div>
-  </footer>
+  <!-- 푸터 — 내용은 assets/js/site-menu.js 한 곳에서 채웁니다 -->
+  <footer id="footer"></footer>
+  <script>window.TieumMenu && TieumMenu.footer();</script>
 
-  <!-- ===== 이메일무단수집거부 모달 ===== -->
-  <div class="modal-overlay" id="emailRefusalModal" onclick="if(event.target===this)closeEmailRefusalModal()">
-    <div class="modal-box email-refusal-box" role="dialog" aria-modal="true" aria-label="이메일무단수집거부 안내">
-      <div class="modal-head">
-        <h2 class="modal-title">이메일무단수집거부</h2>
-        <button class="modal-close" onclick="closeEmailRefusalModal()">✕</button>
-      </div>
-      <div class="modal-body email-refusal-body">
-        <p class="er-intro">
-          웹사이트에 게시된 이메일 주소가 전자우편수집 프로그램이나
-          그 밖의 기술적장치를 이용하여 무단으로 수집되는 것을 거부하며,
-          이를 위반시 정보통신망법에 의해 형사처벌을 유념하시기 바랍니다.
-        </p>
-
-        <div class="er-law-title">
-          정보통신망 이용촉진 및 정보보호등에 관한 법률 제 50조의 2
-        </div>
-        <div class="er-law-sub">전자우편주소의 무단수집행위 등 금지</div>
-
-        <div class="er-article">
-          <div class="er-num">1항</div>
-          <div class="er-text">
-            누구든지 전자우편 주소의 수집을 거부하는 의사가 명시된 인터넷 홈페이지에서 자동으로
-            전자우편 주소를 수집하는 프로그램 및 그 밖의 기술적 장치를 이용한 전자우편
-            주소를 수집하여서는 아니 된다
-          </div>
-        </div>
-        <div class="er-article">
-          <div class="er-num">2항</div>
-          <div class="er-text">
-            누구든지 제 1항의 규정을 위반하여 수집된 전자우편 주소를 판매·유통 하여서는 안 된다
-          </div>
-        </div>
-        <div class="er-article">
-          <div class="er-num">3항</div>
-          <div class="er-text">
-            누구든지 제 1항 및 제 2항의 규정에 의하여 수집·판매 및 유통이 금지된 전자우편주소임을
-            알고 이를 정보전송에 이용하여서는 아니된다
-          </div>
-        </div>
-
-        <div class="er-footer-btn">
-          <button class="btn-primary" onclick="closeEmailRefusalModal()">확인</button>
-        </div>
-      </div>
-    </div>
-  </div>
+  <!-- 이메일무단수집거부 안내 창은 assets/js/site-menu.js 가 필요할 때 만든다 -->
 
   <!-- ===== 멤버십 가입 모달 ===== -->
   <div class="modal-overlay" id="membershipModal" onclick="if(event.target===this)closeMembershipModal()">
@@ -1809,17 +1668,6 @@
   }
   </script>
 
-  <script>
-  /* ═══ 이메일무단수집거부 모달 ═══════════════════════════════ */
-  function openEmailRefusalModal() {
-    document.getElementById('emailRefusalModal').classList.add('open');
-    document.body.style.overflow = 'hidden';
-  }
-  function closeEmailRefusalModal() {
-    document.getElementById('emailRefusalModal').classList.remove('open');
-    document.body.style.overflow = '';
-  }
-  </script>
 
   <script>
   /* ═══ 최신 소식 팝업 ═══════════════════════════════════════ */

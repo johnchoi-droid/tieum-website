@@ -26,34 +26,11 @@
 
   <!-- ===== NAVIGATION ===== -->
   <header id="header">
-    <nav class="nav-container">
-      <a href="index.html" class="logo">
-        <span class="logo-t">T</span><span class="logo-rest">IEUM</span>
-        <span class="logo-kr">티움</span>
-      </a>
-      <ul class="nav-links" id="navLinks">
-        <li class="nav-item"><a href="index.html#about">소개</a></li>
-        <li class="nav-item"><a href="index.html#academy">아카데미</a></li>
-        <li class="nav-item"><a href="index.html#outreach">아웃리치</a></li>
-        <li class="nav-item"><a href="lms.html">러닝센터</a></li>
-        <li class="nav-item"><a href="news.html" class="active">소식</a></li>
-        <li class="nav-item"><a href="newsletter.html">뉴스레터</a></li>
-        <li class="nav-item"><a href="index.html#support">후원</a></li>
-      </ul>
-      <a href="index.html#support" class="btn-donate">후원하기</a>
-            <div class="lang-switcher">
-        <button class="lang-btn" data-lang="ko" onclick="setLang('ko')">한국어</button>
-        <span class="lang-sep">|</span>
-        <button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
-      </div>
-      <button class="hamburger" id="hamburger" aria-label="메뉴 열기">
-        <span></span><span></span><span></span>
-      </button>
-    </nav>
+    <nav class="nav-container" id="siteNav" aria-label="주 메뉴"></nav>
 
     <!-- ===== MEGA MENU PANEL ===== -->
     <div class="mega-panel" id="megaPanel"></div>
-    <script src="assets/js/site-menu.js?v=2"></script>
+    <script src="assets/js/site-menu.js?v=3"></script>
   </header>
 
   <!-- ===== PAGE HERO ===== -->
@@ -134,59 +111,9 @@
   </div>
 
   <!-- ===== FOOTER ===== -->
-  <footer id="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="index.html" class="footer-logo">
-            <span class="logo-t">T</span><span class="logo-rest">IEUM</span>
-          </a>
-          <p class="footer-tagline" data-i18n="foot.tagline">인공지능 시대의 교육 혁신</p>
-          <p class="footer-slogan">The bridge that connects the joy of learning.</p>
-          <p class="footer-desc">사단법인 티움은 AI 기술과 인류의 보편적 가치를 연결하여 다음 세대를 세우는 비영리 교육 기관입니다.</p>
-        </div>
-        <div class="footer-links">
-          <h4>소개</h4>
-          <ul>
-            <li><a href="index.html#about">티움이란</a></li>
-            <li><a href="index.html#vision">비전 &amp; 미션</a></li>
-            <li><a href="index.html#greeting">이사장 인사말</a></li>
-            <li><a href="index.html#team">함께하는 사람들</a></li>
-          </ul>
-        </div>
-        <div class="footer-links">
-          <h4>프로그램</h4>
-          <ul>
-            <li><a href="index.html#future-makers">퓨처 메이커스</a></li>
-            <li><a href="teaching.html">교수학습법</a></li>
-            <li><a href="research.html">연구 &amp; 데이터</a></li>
-            <li><a href="lms.html">러닝센터</a></li>
-          </ul>
-        </div>
-        <div class="footer-links">
-          <h4>소식 &amp; 참여</h4>
-          <ul>
-            <li><a href="news.html">모든 소식</a></li>
-            <li><a href="newsletter.html">뉴스레터</a></li>
-            <li><a href="index.html#support">후원하기</a></li>
-            <li><a href="index.html#contact">문의하기</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; 2026 사단법인 티움(TIEUM). All rights reserved.</p>
-        <p>고유번호: 454-82-00464 | 서울특별시 서초구 효령로 57길 3</p>
-        <p>
-          <a href="terms.html" style="color:inherit;opacity:.7;text-decoration:underline;">이용약관</a>
-          &nbsp;·&nbsp;
-          <a href="privacy.html" style="color:inherit;opacity:.7;text-decoration:underline;">개인정보 처리방침</a>
-          &nbsp;·&nbsp;
-          <a href="copyright.html" style="color:inherit;text-decoration:underline;">저작권 보호 정책</a>
-        </p>
-        <p class="footer-report">공익위반사항 제보 (법인세법 시행령 제39조) : <a href="https://www.acrc.go.kr" target="_blank" rel="noopener" title="국민권익위원회 (새 창)">국민권익위원회</a> · <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=13386&amp;cntntsId=109155" target="_blank" rel="noopener" title="국세청 탈세제보 (새 창)">국세청</a> · <a href="https://www.sciencecenter.go.kr" target="_blank" rel="noopener" title="국립과천과학관 (새 창)">국립과천과학관</a></p>
-      </div>
-    </div>
-  </footer>
+  <!-- 푸터 — 내용은 assets/js/site-menu.js 한 곳에서 채웁니다 -->
+  <footer id="footer"></footer>
+  <script>window.TieumMenu && TieumMenu.footer();</script>
 
   <button id="backToTop" class="back-to-top" aria-label="맨 위로">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">

@@ -26,34 +26,11 @@
 
 <!-- ══════════════ HEADER ══════════════ -->
 <header id="header">
-    <nav class="nav-container">
-      <a href="index.html" class="logo">
-        <span class="logo-t">T</span><span class="logo-rest">IEUM</span>
-        <span class="logo-kr">티움</span>
-      </a>
-      <ul class="nav-links" id="navLinks">
-        <li class="nav-item"><a href="index.html#about">소개</a></li>
-        <li class="nav-item"><a href="index.html#academy">아카데미</a></li>
-        <li class="nav-item"><a href="index.html#outreach">아웃리치</a></li>
-        <li class="nav-item"><a href="lms.html">러닝센터</a></li>
-        <li class="nav-item"><a href="news.html">소식</a></li>
-        <li class="nav-item"><a href="newsletter.html">뉴스레터</a></li>
-        <li class="nav-item"><a href="index.html#support">후원</a></li>
-      </ul>
-      <a href="index.html#support" class="btn-donate">후원하기</a>
-      <div class="lang-switcher">
-        <button class="lang-btn" data-lang="ko" onclick="setLang('ko')">한국어</button>
-        <span class="lang-sep">|</span>
-        <button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
-      </div>
-      <button class="hamburger" id="hamburger" aria-label="메뉴 열기">
-        <span></span><span></span><span></span>
-      </button>
-    </nav>
+    <nav class="nav-container" id="siteNav" aria-label="주 메뉴"></nav>
 
     <!-- ===== MEGA MENU PANEL ===== -->
     <div class="mega-panel" id="megaPanel"></div>
-    <script src="assets/js/site-menu.js?v=2"></script>
+    <script src="assets/js/site-menu.js?v=3"></script>
   </header>
 
 <!-- ══════════════ HERO ══════════════ -->
@@ -83,22 +60,9 @@
 </div>
 
 <!-- ══════════════ FOOTER ══════════════ -->
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-brand">
-      <span class="logo-t">T</span><span class="logo-rest">IEUM</span>
-      <span class="logo-kr">티움</span>
-    </div>
-    <p class="footer-slogan">The bridge that connects the joy of learning.</p>
-    <p class="footer-copy">
-      © 2026 사단법인 티움(TIEUM). All rights reserved. ·
-      <a href="terms.html" style="color:inherit;opacity:.7;text-decoration:underline;">이용약관</a> ·
-      <a href="privacy.html" style="color:inherit;opacity:.7;text-decoration:underline;">개인정보 처리방침</a> ·
-      <a href="copyright.html" style="color:inherit;text-decoration:underline;">저작권 보호 정책</a>
-    </p>
-    <p class="footer-report">공익위반사항 제보 (법인세법 시행령 제39조) : <a href="https://www.acrc.go.kr" target="_blank" rel="noopener" title="국민권익위원회 (새 창)">국민권익위원회</a> · <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=13386&amp;cntntsId=109155" target="_blank" rel="noopener" title="국세청 탈세제보 (새 창)">국세청</a> · <a href="https://www.sciencecenter.go.kr" target="_blank" rel="noopener" title="국립과천과학관 (새 창)">국립과천과학관</a></p>
-  </div>
-</footer>
+<!-- 푸터 — 내용은 assets/js/site-menu.js 한 곳에서 채웁니다 -->
+  <footer id="footer"></footer>
+  <script>window.TieumMenu && TieumMenu.footer();</script>
 
 <!-- ══════════════ SCRIPTS ══════════════ -->
 <script src="assets/js/weekly-data.js?v=12"></script>
