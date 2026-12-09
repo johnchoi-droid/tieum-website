@@ -17,51 +17,6 @@
       'nav.donate':      '후원하기',
       'nav.lms': '러닝센터',
 
-      /* ── Mega menu cols ── */
-      'mega.col1.title': '소개',
-      'mega.col1.l1': '티움이란',
-      'mega.col1.l2': '비전 &amp; 미션',
-      'mega.col1.l3': '이사장 인사말',
-      'mega.col1.l4': '함께하는 사람들',
-      'mega.col1.l5': '연혁',
-      'mega.col1.l6': '함께하는 곳',
-      'mega.col1.l7': '찾아오시는 길',
-
-      'mega.col2.title': '아카데미',
-      'mega.col2.l1': '프로그램 소개',
-      'mega.col2.l2': 'TFM Academy',
-      'mega.col2.l3': '제1기 미래아카데미',
-      'mega.col2.l4': '교수학습법',
-      'mega.col2.l5': '연구 Data',
-      'mega.col2.l6': '티움 학술 연구',
-      'mega.col2.l6': '🎓 러닝센터',
-
-      'mega.col3.title': '아웃리치',
-      'mega.col3.l1': '티움 글로벌',
-      'mega.col3.l2': '비전캠프',
-      'mega.col3.l3': '국내외 아웃리치',
-      'mega.col3.l4': '견미단 × 프로라이프',
-      'mega.col3.l5': '청소년 프로라이프',
-
-      'mega.col4.title': '소식',
-      'mega.col4.l1': '전체 소식',
-      'mega.col4.l2': '교수학습 소식',
-      'mega.col4.l3': '연구·데이터',
-      'mega.col4.l4': '러닝센터',
-
-      'mega.col5.title1': '뉴스레터',
-      'mega.col5.l1': '뉴스레터 전체 보기',
-      'mega.col5.wk': '티움 위클리',
-      'mega.col5.title2': '후원',
-      'mega.col5.l2': '정기 후원',
-      'mega.col5.l3': '일시 후원',
-      'mega.col5.l4': '파트너 문의',
-
-      'mega.lms.title': '러닝센터',
-      'mega.lms.l1': '러닝센터 홈',
-      'mega.lms.l2': 'PBL 프로그램',
-      'mega.lms.l3': '워크스페이스',
-
       /* ── index.html — Hero ── */
       'hero.label':   '사단법인 티움 | TIEUM',
       'hero.title':   '인공지능 시대,<br /><em>교육으로 세상을</em><br />변화시킵니다',
@@ -465,51 +420,6 @@
       'nav.membership':  'Join Membership',
       'nav.donate':      'Donate',
       'nav.lms': 'Learning Center',
-
-      /* ── Mega menu cols ── */
-      'mega.col1.title': 'About',
-      'mega.col1.l1': 'About TIEUM',
-      'mega.col1.l2': 'Vision &amp; Mission',
-      'mega.col1.l3': "Chairman's Message",
-      'mega.col1.l4': 'Our Team',
-      'mega.col1.l5': 'History',
-      'mega.col1.l6': 'Partners',
-      'mega.col1.l7': 'Location',
-
-      'mega.col2.title': 'Academy',
-      'mega.col2.l1': 'Programs',
-      'mega.col2.l2': 'TFM Academy',
-      'mega.col2.l3': '1st Future Academy',
-      'mega.col2.l4': 'Teaching Methods',
-      'mega.col2.l5': 'Research Data',
-      'mega.col2.l6': 'TIEUM Research Papers',
-      'mega.col2.l6': '🎓 Learning Center',
-
-      'mega.col3.title': 'Outreach',
-      'mega.col3.l1': 'TIEUM Global',
-      'mega.col3.l2': 'Vision Camp',
-      'mega.col3.l3': 'Domestic & Global Outreach',
-      'mega.col3.l4': 'Gyeonmidan × Pro-Life',
-      'mega.col3.l5': 'Youth Pro-Life',
-
-      'mega.col4.title': 'News',
-      'mega.col4.l1': 'All News',
-      'mega.col4.l2': 'Teaching News',
-      'mega.col4.l3': 'Research · Data',
-      'mega.col4.l4': 'Learning Center',
-
-      'mega.col5.title1': 'Newsletter',
-      'mega.col5.l1': 'View All Newsletters',
-      'mega.col5.wk': 'TIEUM Weekly',
-      'mega.col5.title2': 'Support',
-      'mega.col5.l2': 'Regular Donation',
-      'mega.col5.l3': 'One-time Donation',
-      'mega.col5.l4': 'Partner Inquiry',
-
-      'mega.lms.title': 'Learning Center',
-      'mega.lms.l1': 'Learning Center Home',
-      'mega.lms.l2': 'PBL Programs',
-      'mega.lms.l3': 'Workspace',
 
       /* ── Hero ── */
       'hero.label':   'TIEUM Nonprofit Foundation',
@@ -978,73 +888,11 @@
     document.querySelectorAll('.btn-donate').forEach(el => el.textContent = t['nav.donate']);
     document.querySelectorAll('.btn-lms-shortcut').forEach(el => el.textContent = t['nav.lms']);
 
-    /* Mega menu columns — identified by link content, not position,
-       so adding/removing/reordering columns never causes label↔link drift. */
-    document.querySelectorAll('.mega-col').forEach(col => {
-      switch (megaColType(col)) {
-        case 'about':
-          setText(col, '.mega-col-title', t['mega.col1.title']);
-          setLinks(col, [t['mega.col1.l1'],t['mega.col1.l2'],t['mega.col1.l3'],t['mega.col1.l4'],t['mega.col1.l5'],t['mega.col1.l6'],t['mega.col1.l7']]);
-          break;
-        case 'academy':
-          setText(col, '.mega-col-title', t['mega.col2.title']);
-          setLinks(col, [t['mega.col2.l1'],t['mega.col2.l2'],t['mega.col2.l3'],t['mega.col2.l4'],t['mega.col2.l5'],t['mega.col2.l6']]);
-          break;
-        case 'outreach':
-          setText(col, '.mega-col-title', t['mega.col3.title']);
-          setLinks(col, [t['mega.col3.l2'],t['mega.col3.l3']]);
-          break;
-        case 'lms':
-          setText(col, '.mega-col-title', t['mega.lms.title']);
-          setLinks(col, [t['mega.lms.l1'],t['mega.lms.l2'],t['mega.lms.l3']]);
-          break;
-        case 'news':
-          setText(col, '.mega-col-title', t['mega.col4.title']);
-          setLinks(col, [t['mega.col4.l1'],t['mega.col4.l2'],t['mega.col4.l3']]);
-          break;
-        case 'newsletter': {
-          const titles = col.querySelectorAll('.mega-col-title');
-          if (titles[0]) titles[0].textContent = t['mega.col5.title1'];
-          if (titles[1]) titles[1].textContent = t['mega.col5.title2'];
-          const uls = col.querySelectorAll('ul');
-          if (uls[0]) setUlLinks(uls[0], [t['mega.col5.l1']]);
-          if (uls[1]) setUlLinks(uls[1], [t['mega.col5.l2'],t['mega.col5.l3'],t['mega.col5.l4']]);
-          break;
-        }
-      }
-    });
-  }
-
-  /* Classify a mega-col by the href of its first link. */
-  function megaColType(col) {
-    const a = col.querySelector('ul li a');
-    if (!a) return null;
-    const href = a.getAttribute('href') || '';
-    if (href.indexOf('lms') >= 0)            return 'lms';
-    if (href.indexOf('outreach') >= 0)       return 'outreach';
-    if (href.indexOf('newsletter') >= 0)     return 'newsletter';
-    if (href.indexOf('news.html') >= 0)      return 'news';
-    if (href.indexOf('#academy') >= 0 ||
-        href.indexOf('teaching') >= 0)       return 'academy';
-    if (href.indexOf('#about') >= 0 ||
-        href.indexOf('about.html') >= 0 ||
-        href.indexOf('index.html') >= 0)     return 'about';
-    return null;
-  }
-
-  function setText(container, selector, value) {
-    const el = container.querySelector(selector);
-    if (el) el.textContent = value;
-  }
-
-  function setLinks(container, labels) {
-    const links = container.querySelectorAll('ul li a');
-    links.forEach((a, i) => { if (labels[i] !== undefined) a.innerHTML = labels[i]; });
-  }
-
-  function setUlLinks(ul, labels) {
-    const links = ul.querySelectorAll('li a');
-    links.forEach((a, i) => { if (labels[i] !== undefined) a.textContent = labels[i]; });
+    /* 펼침 메뉴(메가 메뉴)는 assets/js/site-menu.js 가 한국어·영어 이름을
+       모두 갖고 직접 그린다. 여기서는 언어만 알려 준다.
+       (예전에는 이 자리에서 메뉴 글자를 "위에서부터 순서대로" 덮어써서,
+        메뉴 항목이 늘면 이름과 연결 주소가 어긋났다.) */
+    if (window.TieumMenu) window.TieumMenu.setLang(lang);
   }
 
   /* ── data-i18n attribute translations ───────────── */

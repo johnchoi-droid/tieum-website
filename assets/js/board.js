@@ -943,6 +943,18 @@
   /* ── 초기화 ─────────────────────────────────────── */
   buildWriteModal();
   buildLoginModal();
+
+  // 주소의 ?cat= 으로 분류 탭을 미리 고르기 (예: news.html?cat=notice)
+  // — 상단 메뉴의 '교육·연구 소식', '공지'가 이 주소로 들어온다.
+  (function () {
+    let cat = '';
+    try { cat = new URLSearchParams(location.search).get('cat') || ''; } catch (e) {}
+    if (!cat || !CFG.tabs.some(t => t.cat === cat)) return;
+    S.tab = cat;
+    document.querySelectorAll('.board-tab-btn').forEach(b =>
+      b.classList.toggle('active', b.dataset.cat === cat));
+  })();
+
   render();                              // 즉시 렌더(정적/캐시)
   loadRemote().then(render);             // 원격 최신본 반영 후 재렌더
 
