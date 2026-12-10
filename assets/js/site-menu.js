@@ -19,6 +19,39 @@
 (function () {
   'use strict';
 
+  /* ── ⓪ 가입 경로 기억 (SNS 전략용) ─────────────────
+     ?src=shorts · ?utm_source=instagram 로 들어오면 그 값을, 없으면 들어온 사이트(유튜브·인스타 등)를
+     30일간 기억했다가 멤버십·러닝센터 가입 때 시트 '출처' 칸에 "membership · shorts"처럼 붙여 보낸다.
+     주소에 src 가 있으면 늘 새 값으로 바꾸고, 들어온 사이트만 알 때는 처음 값을 유지한다. */
+  var PATH_KEY = 'tieum-join-path', PATH_DAYS = 30;
+  function cleanPath(v) {
+    return String(v || '').toLowerCase().replace(/[^a-z0-9가-힣._-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40);
+  }
+  function refName(ref) {
+    var h = ''; try { h = new URL(ref).hostname.replace(/^www\.|^m\./, ''); } catch (e) { return ''; }
+    if (!h || /(^|\.)tieum\.org$|^localhost$|^127\./.test(h)) return '';
+    var map = [[/youtube\.com$|youtu\.be$/, 'youtube'], [/instagram\.com$/, 'instagram'], [/facebook\.com$|fb\.com$|fb\.me$/, 'facebook'],
+      [/threads\.(net|com)$/, 'threads'], [/blog\.naver\.com$/, 'naver-blog'], [/naver\.com$/, 'naver'], [/kakao\.com$|kakaocdn/, 'kakao'],
+      [/linkedin\.com$|lnkd\.in$/, 'linkedin'], [/t\.co$|twitter\.com$|x\.com$/, 'x'], [/tiktok\.com$/, 'tiktok'],
+      [/google\./, 'google'], [/daum\.net$/, 'daum'], [/talentium\.co\.kr$/, 'talentium']];
+    for (var i = 0; i < map.length; i++) if (map[i][0].test(h)) return map[i][1];
+    return cleanPath(h);
+  }
+  try {
+    var qs = new URLSearchParams(location.search);
+    var given = cleanPath(qs.get('src') || qs.get('utm_source'));
+    var saved = JSON.parse(localStorage.getItem(PATH_KEY) || 'null');
+    if (saved && Date.now() - saved.t > PATH_DAYS * 864e5) saved = null;
+    if (given) localStorage.setItem(PATH_KEY, JSON.stringify({ p: given, t: Date.now() }));
+    else if (!saved) { var r = refName(document.referrer); if (r) localStorage.setItem(PATH_KEY, JSON.stringify({ p: r, t: Date.now() })); }
+  } catch (e) {}
+  function joinPath() {
+    try { var o = JSON.parse(localStorage.getItem(PATH_KEY) || 'null'); return o && Date.now() - o.t <= PATH_DAYS * 864e5 ? o.p : ''; }
+    catch (e) { return ''; }
+  }
+  /* 가입 출처에 경로 붙이기: withPath('membership') → 'membership · shorts' */
+  function withPath(source) { var p = joinPath(); return p ? source + ' · ' + p : source; }
+
   /* ── ① 상단 가로 메뉴 ──────────────────────────────
      pages: 이 항목을 '지금 보는 곳'으로 굵게 표시할 페이지 파일 이름들 */
   var TOP_NAV = [
@@ -388,7 +421,7 @@
   if (panel) renderMega(panel);
   setLang(currentLang());
 
-  window.TieumMenu = {
+  window.TieumMenu = { withPath: withPath, joinPath: joinPath, 
     setLang: setLang,
     footer: function () {
       var f = document.getElementById('footer');

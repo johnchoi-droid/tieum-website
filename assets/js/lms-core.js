@@ -35,7 +35,7 @@
           email:    member.email || '',
           category: member.category || '',
           phone:    member.phone || '',
-          source:   member.source || 'lms',
+          source:   (window.TieumMenu && TieumMenu.withPath) ? TieumMenu.withPath(member.source || 'lms') : (member.source || 'lms'),   /* 가입 경로(src) 포함 */
           ts:       Date.now()
         })
       }).then(function () { return { ok: true }; })

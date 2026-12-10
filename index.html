@@ -109,7 +109,7 @@
 
     <!-- ===== MEGA MENU — 내용은 assets/js/site-menu.js 한 곳에서 채웁니다 ===== -->
     <div class="mega-panel" id="megaPanel"></div>
-    <script src="assets/js/site-menu.js?v=4"></script>
+    <script src="assets/js/site-menu.js?v=5"></script>
   </header>
 
   
@@ -1671,7 +1671,8 @@
         method: 'POST',
         body: JSON.stringify({
           name: name, email: email, category: role, phone: phone,
-          source: 'membership', ts: Date.now()
+          source: window.TieumMenu && TieumMenu.withPath ? TieumMenu.withPath('membership') : 'membership',   /* 가입 경로(src) 포함 */
+          ts: Date.now()
         })
       }).then(msDone, msFail);
     } catch (e) { msFail(); }
