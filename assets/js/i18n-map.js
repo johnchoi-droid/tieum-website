@@ -1,5 +1,6 @@
 /* TIEUM KO→EN text-node translation map — auto-applied by i18n.js applyTextMap() */
 window.KO2EN = {
+ "✉️ 뉴스레터 받아보기 (멤버십 가입)": "✉️ Get the Newsletter (Join Membership)",
  /* ── 미래아카데미 소개 문구 순화 (2026-12-10) ── */
  "\"자유민주주의와 시장경제, 변하지 않는 가치를 바탕으로": "\"On a foundation of liberal democracy, the market economy, and timeless values,",
  "AI 시대를 준비하고 선도하는 각 분야의 Top 리더를 키운다.\"": "raising top leaders in every field who prepare for and lead the AI era.\"",
