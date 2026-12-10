@@ -1,5 +1,12 @@
 /* TIEUM KO→EN text-node translation map — auto-applied by i18n.js applyTextMap() */
 window.KO2EN = {
+ /* ── 미래아카데미 소개 문구 순화 (2026-12-10) ── */
+ "\"자유민주주의와 시장경제, 변하지 않는 가치를 바탕으로": "\"On a foundation of liberal democracy, the market economy, and timeless values,",
+ "AI 시대를 준비하고 선도하는 각 분야의 Top 리더를 키운다.\"": "raising top leaders in every field who prepare for and lead the AI era.\"",
+ "자유민주주의 가치": "Liberal Democratic Values",
+ "5~6주 · 자유민주주의의 뿌리 · 팀 매칭": "Weeks 5–6 · Roots of Liberal Democracy · Team Matching",
+ "5주 (5/30): 자유민주주의의 뿌리와 역사 — 조평세 박사": "Week 5 (5/30): The Roots and History of Liberal Democracy — Dr. Cho Pyeong-se",
+ "자유민주주의의 뿌리와 역사": "The Roots and History of Liberal Democracy",
  /* ── 메인 화면 영어 보완 (2026-12-09): STAR 안내 띠·팝업, 소식 카드, 언론 보도 ── */
  "제2기 미래아카데미 협약 체결 — 12월 7일(월)부터 2기 모집": "Agreement signed for the 2nd Future Academy — applications open Monday, Dec 7",
  "재단법인 대한민국역사와미래와 사단법인 티움이 제2기 미래아카데미를 함께 열기 위한 공동업무협력협약을 맺었습니다. 2기는 2027년 1월 9일(토) 개강해 12주 …": "The Korea History & Future Foundation and TIEUM have signed a joint cooperation agreement to run the 2nd Future Academy together. The 2nd cohort opens on Saturday, Jan 9, 2027 and runs for 12 weeks…",
@@ -663,7 +670,7 @@ window.KO2EN = {
  "대상": "Target",
  "대표": "CEO",
  "대한민국역사와미래재단": "Korea History & Future Foundation",
- "재단법인 대한민국역사와미래가 주최하고 티움이 주관하는 청년 리더 양성 프로그램. 보수적 가치를 기반으로 AI 시대를 선도할 각 분야 Top 리더를 키웁니다.": "A young-leader development program hosted by the Korea History & Future Foundation and organized by TIEUM. Raising top leaders in every field to lead the AI era on a foundation of conservative values.",
+ "재단법인 대한민국역사와미래가 주최하고 티움이 주관하는 청년 리더 양성 프로그램. 자유민주주의와 시장경제, 변하지 않는 가치를 바탕으로 AI 시대를 선도할 각 분야 Top 리더를 키웁니다.": "A young-leader development program hosted by the Korea History & Future Foundation and organized by TIEUM. Raising top leaders in every field to lead the AI era grounded in liberal democracy, the market economy, and timeless values.",
  "대한민국의 핵심 가치를 계승하고, AI 시대의 급격한 변화에 능동적으로 대응할 수 있는 실천형 미래 리더를 양성합니다. 단순한 지식 전달을 넘어 프로젝트 기반 학습(PBL)을 통해 각 분야에서 실질적인 변화를 만들어낼 역량을 키웁니다.": "We raise hands-on future leaders who inherit Korea's core values and respond proactively to the rapid changes of the AI era. Beyond knowledge transfer, project-based learning (PBL) builds the capacity to create real change in each field.",
  "댓글": "Comments",
  "댓글순": "Most Commented",
