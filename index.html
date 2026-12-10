@@ -109,7 +109,7 @@
 
     <!-- ===== MEGA MENU — 내용은 assets/js/site-menu.js 한 곳에서 채웁니다 ===== -->
     <div class="mega-panel" id="megaPanel"></div>
-    <script src="assets/js/site-menu.js?v=3"></script>
+    <script src="assets/js/site-menu.js?v=4"></script>
   </header>
 
   
@@ -610,12 +610,14 @@
       <h2 class="section-title" data-i18n="prog.title">프로그램 소개</h2>
       <p class="section-desc" data-i18n="prog.desc">AI 시대에 맞는 교육 프로그램으로 다음 세대를 준비시킵니다</p>
 
+      <!-- STAR 오픈 특강 안내 띠 — 2026-12-10 잠정 연기로 가림. 다시 열 때 이 주석 표시만 지우기
       <a href="star/" class="star-strip" style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin:0 0 32px;padding:18px 24px;border-radius:16px;background:linear-gradient(100deg,#0f2848 0%,#1B4F8A 100%);color:#fff;text-decoration:none;box-shadow:0 10px 28px rgba(15,40,72,.18);">
         <span style="background:#F5A623;color:#1a1a2e;font-weight:800;font-size:.78rem;border-radius:999px;padding:4px 12px;">모집 중</span>
         <span style="font-weight:800;font-size:1.02rem;">STAR 오픈 특강 — 세계적 한인 과학자의 연구, 고등학생 누구에게나 열린 특강</span>
         <span style="color:rgba(255,255,255,.75);font-size:.88rem;">12월 14일(월) 밤 10시 · 온라인 · 예비 고1과 고등학생 누구나</span>
         <span style="margin-left:auto;color:#ffd27a;font-weight:700;font-size:.92rem;">자세히 보기 →</span>
       </a>
+      -->
 
       <div class="programs-grid">
 
@@ -1298,6 +1300,7 @@
             <span class="press-headline">Nepali journalists' forum calls for youth-led AI innovation at Seoul summit</span>
             <span class="press-foot"><b>The Kathmandu Post</b> · 2026.11.30 <span class="press-go">기사 보기 ↗</span></span>
           </a>
+          <!-- STAR 멘토십 보도 4건 — 2026-12-10 잠정 연기로 가림. 다시 열 때 이 주석 표시만 지우기
           <a class="press-card" href="https://n.news.naver.com/mnews/article/008/0005448959?sid=101" target="_blank" rel="noopener">
             <span class="press-cat cat-st">STAR 멘토십</span>
             <span class="press-headline">美과학계가 인정한 한인교수들, 스타멘토로 한국 청소년 직접지도</span>
@@ -1318,6 +1321,7 @@
             <span class="press-headline">티움, 고교생 대상 미국 한인석학 특별한 강의 'Star오픈 특강'</span>
             <span class="press-foot"><b>머니투데이</b> · 2026.12.01 <span class="press-go">기사 보기 ↗</span></span>
           </a>
+          -->
           <a class="press-card" href="pyex2026/#press">
             <span class="press-cat cat-px">PYEX 2026</span>
             <span class="press-headline">PYEX 2026 국내외 보도 12건 모아 보기 (네팔 언론·참가 대학 채널 포함)</span>
@@ -3083,7 +3087,7 @@ function closeProlife2() {
   </div>
   <script>
   (function () {
-    var STAR_POPUP_ENABLED = true;
+    var STAR_POPUP_ENABLED = false;   /* 2026-12-10 STAR 오픈 특강 잠정 연기로 끔 */
     var STAR_POPUP_UNTIL = '2026-12-11';   /* 오픈 특강 신청 마감일 */
     var KEY = 'tieum-star-popup-dismissed';
     var ov = document.getElementById('starPopup');

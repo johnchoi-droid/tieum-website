@@ -47,8 +47,10 @@
       ['index.html#future-makers',  'TFM Academy',        'TFM Academy'],
       ['index.html#future-academy', '미래아카데미 2기',   'Future Academy, 2nd Cohort',
         { ko: '모집', en: 'Open', until: '2026-12-28' }],   /* 접수 마감일 */
-      ['star/',                     'STAR 오픈 특강',     'STAR Open Lecture',
-        { ko: '모집', en: 'Open', until: '2026-12-11' }],   /* 신청 마감일 */
+      /* STAR 오픈 특강 — 2026-12-10 잠정 연기로 메뉴에서 가림. 다시 열 때 아래 두 줄 앞의 // 를 지우기
+      // ['star/',                     'STAR 오픈 특강',     'STAR Open Lecture',
+      //   { ko: '모집', en: 'Open', until: '2026-12-11' }],
+      */
       ['pyex2026/',                 'PYEX 2026 국제포럼', 'PYEX 2026 International Forum'],
       ['teaching.html',             '교수학습법',         'Teaching Methods'],
       ['research.html',             '연구 Data',          'Research Data'],
