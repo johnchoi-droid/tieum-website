@@ -110,7 +110,7 @@
       'prog.tfm.m1':'🎯 예비 중1 ~ 예비 고3',
       'prog.tfm.m2':'📅 매년 1월 · 4주 토요일',
       'prog.tfm.m3':'📍 티움 센터 (서초구)',
-      'prog.fa.h':  '제1기 미래아카데미<br /><span>Future Academy</span>',
+      'prog.fa.h':  '미래아카데미<br /><span>Future Academy</span>',
       'prog.fa.p':  '재단법인 대한민국역사와미래가 주최하고 티움이 주관하는 청년 리더 양성 프로그램. 자유민주주의와 시장경제, 변하지 않는 가치를 바탕으로 AI 시대를 선도할 각 분야 Top 리더를 키웁니다.',
       'prog.tm.h':  '교수학습법<br /><span>Teaching Methodology</span>',
       'prog.tm.p':  'AI 시대에 효과적인 교육을 위한 혁신적 교수학습법을 교사·교육자·현장 교육가들에게 제공합니다.',
@@ -406,7 +406,7 @@
       'teach.tab.resource':   '자료',
       'teach.tab.review':     '후기',
       /* ── standalone page headings ── */
-      'prog.fa.h_plain':      '제1기 미래아카데미',
+      'prog.fa.h_plain':      '미래아카데미',
     },
 
     en: {
@@ -514,7 +514,7 @@
       'prog.tfm.m1':'🎯 Pre-Grade 7 ~ Pre-Grade 12',
       'prog.tfm.m2':'📅 Every January · 4 Saturdays',
       'prog.tfm.m3':'📍 TIEUM Center (Seocho-gu)',
-      'prog.fa.h':  '1st Future Academy<br /><span>Future Academy</span>',
+      'prog.fa.h':  'Future Academy<br /><span>Young Leaders Program</span>',
       'prog.fa.p':  'A young leader development program hosted by the Korea History and Future Foundation and organized by TIEUM. Raises top leaders in each field to lead the AI era, grounded in liberal democracy, the market economy, and timeless values.',
       'prog.tm.h':  'Teaching Methodology<br /><span>Teaching Methodology</span>',
       'prog.tm.p':  'We provide innovative teaching methodologies for effective education in the AI era to teachers, educators, and field practitioners.',
@@ -839,7 +839,7 @@
       'teach.tab.resource':   'Resources',
       'teach.tab.review':     'Reviews',
       /* ── standalone page headings ── */
-      'prog.fa.h_plain':      '1st Future Academy',
+      'prog.fa.h_plain':      'Future Academy',
     }
   };
 

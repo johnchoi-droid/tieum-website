@@ -1,5 +1,7 @@
 /* TIEUM KO→EN text-node translation map — auto-applied by i18n.js applyTextMap() */
 window.KO2EN = {
+ "미래아카데미 제2기 모집 — 티움": "Future Academy — Cohort 2 Recruiting | TIEUM",
+ "제2기 모집 중 · 12월 28일 마감 ↓": "Cohort 2 now recruiting · Apply by Dec 28 ↓",
  /* ── 2026-12-11 점검: 미래아카데미 2기·1기, 연구 논문, 작은 누락 ── */
  "제2기 모집 중 · 12월 28일(월) 접수 마감": "Cohort 2 now recruiting · Apply by Mon, Dec 28",
  "제2기 미래아카데미, 2027년 1월 9일 개강합니다": "Future Academy Cohort 2 opens January 9, 2027",
