@@ -121,7 +121,7 @@
     desc: ['사단법인 티움은 AI 기술과 인류의 보편적 가치를 연결하여 다음 세대를 세우는 비영리 교육 기관입니다.',
            'TIEUM is a nonprofit educational organization that connects AI technology with universal human values to empower the next generation.'],
     social: [
-      ['https://www.youtube.com/@%EC%82%AC%ED%8B%B0%EC%9B%80TIEUM', '유튜브', 'YouTube', 'youtube'],
+      ['https://www.youtube.com/@tieum.official',                   '유튜브', 'YouTube', 'youtube'],
       ['https://www.instagram.com/tieum_official/',              '인스타그램', 'Instagram', 'instagram'],
       ['https://blog.naver.com/tieum0421',                       '네이버 블로그', 'Naver Blog', 'naver']
     ],
