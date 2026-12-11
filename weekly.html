@@ -21,6 +21,12 @@
   <link rel="icon" type="image/png" href="assets/images/tieum-icon-192.png" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/images/tieum-icon-32.png" />
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
+  <style>
+    /* 위클리 머리 띠 색: 티움 로고(네이비·청록·금색)와 인스타 카드뉴스 색에서 뽑은 5색을 호수마다 돌려 씀 */
+    .nl-card-accent.wk-light, .nl-modal-header.wk-light { color: #0f2848; }
+    .wk-light .nl-issue-badge { background: rgba(15,40,72,.12); border-color: rgba(15,40,72,.28); }
+    .nl-modal-box.wk-light-box .modal-close { background: rgba(15,40,72,.12); color: #0f2848; border-color: rgba(15,40,72,.3); }
+  </style>
 </head>
 <body>
 
@@ -67,6 +73,19 @@
 <!-- ══════════════ SCRIPTS ══════════════ -->
 <script src="assets/js/weekly-data.js?v=13"></script>
 <script>
+/* ── 머리 띠 색: 5색을 호수 순서대로 돌림(같은 호는 늘 같은 색) ── */
+var WK_PALETTE = [
+  { bg: '#1B4F8A', light: false },  /* 티움 네이비 */
+  { bg: '#3B7F80', light: false },  /* 로고 청록(흰 글씨가 읽히게 조금 짙게) */
+  { bg: '#F5A623', light: true  },  /* 카드뉴스 오렌지(로고 금색 계열) — 글씨는 네이비 */
+  { bg: '#2D6EC4', light: false },  /* 카드뉴스 블루 */
+  { bg: '#0F2848', light: false }   /* 로고 딥네이비 */
+];
+function wkTheme(nl) {
+  var n = parseInt(nl.issue, 10) || 1;
+  return WK_PALETTE[(n - 1) % WK_PALETTE.length];
+}
+
 /* ── 렌더링 ── */
 function renderCards() {
   var data = window.WEEKLY_DATA || [];
@@ -82,7 +101,7 @@ function renderCards() {
   grid.innerHTML = data.map(function(nl) {
     return [
       '<article class="nl-card" onclick="openNlModal(\'' + nl.id + '\')">',
-      '  <div class="nl-card-accent" style="background:' + nl.color + '">',
+      '  <div class="nl-card-accent' + (wkTheme(nl).light ? ' wk-light' : '') + '" style="background:' + wkTheme(nl).bg + '">',
       '    <span class="nl-issue-badge">제' + nl.issue + '호</span>',
       '    <div class="nl-card-date">' + nl.label + '</div>',
       '  </div>',
@@ -105,7 +124,7 @@ function openNlModal(id) {
   if (!nl) return;
 
   document.getElementById('nlModalContent').innerHTML = [
-    '<div class="nl-modal-header" style="background:' + nl.color + '">',
+    '<div class="nl-modal-header' + (wkTheme(nl).light ? ' wk-light' : '') + '" style="background:' + wkTheme(nl).bg + '">',
     '  <div class="nl-modal-meta-row">',
     '    <span class="nl-issue-badge">제' + nl.issue + '호</span>',
     '    <p class="nl-modal-date">' + nl.label + '</p>',
@@ -115,6 +134,8 @@ function openNlModal(id) {
     '<div class="nl-modal-body">' + nl.content + '</div>'
   ].join('\n');
 
+  var box = document.querySelector('#nlModal .nl-modal-box');
+  if (box) box.classList.toggle('wk-light-box', !!wkTheme(nl).light);
   document.getElementById('nlModal').classList.add('open');
   document.body.style.overflow = 'hidden';
 }
