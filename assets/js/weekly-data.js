@@ -10,6 +10,139 @@
 
 window.WEEKLY_DATA = [
   {
+    id:      'wk-2026-51',
+    issue:   14,
+    period:  '2026-12-14/2026-12-18',
+    label:   '2026년 12월 14일 – 18일',
+    title:   '제14호 — 끄는 스위치, 곁에 앉는 사람',
+    summary: '이번 주 국내외 AI·교육 뉴스 69건. 구글은 학교가 검색의 AI 기능을 끌 수 있게 허용했고, 교육부는 AI 판별 결과만으로 부정행위를 확정하지 않겠다고 윤리원칙에 적었습니다. 그러나 AI 강좌를 열어도 자리는 비어 있었고, 배움이 넓어진 곳에는 곁에 앉은 사람이 있었습니다.',
+    color:   '#1B4F8A',
+    content: `
+      <p style="color:#718096;font-size:.9rem;margin-bottom:24px;">2026년 12월 14일 – 18일 · 티움 위클리 제14호</p>
+
+      <p>사랑하는 티움 후원자 여러분, 그리고 티움을 찾아 주신 방문자 여러분, 안녕하세요. 티움 사무국장 최주안입니다.</p>
+      <p>지난주에는 미국 학교들이 AI에 브레이크를 밟는 장면을 보았습니다. 이번 주에는 그 브레이크가 손에 쥘 수 있는 스위치가 되었습니다. 구글이 학교가 검색의 AI 기능을 끌 수 있도록 허용하기로 한 것입니다. 한국에서는 교육부가 AI 판별 결과만으로 부정행위를 확정할 수 없다고 윤리원칙에 적었습니다. 끄는 법과 가려내는 기준이 함께 생긴 한 주였습니다. 그런데 다른 쪽에서는 AI 강좌를 열어도 학생이 오지 않는다는 기사가 이어졌습니다. <strong>스위치는 손에 쥐었습니다. 그러면 누가 아이 곁에 앉아 줄까요?</strong></p>
+
+      <p style="margin:22px 0 6px;"><img src="assets/images/weekly/wk-2026-51.jpg" alt="일러스트 — 눈 내리는 겨울 저녁 동네 배움터, 빈 의자들이 줄지어 있는 방 한쪽 탁자에서 할머니가 직접 노트북 자판을 누르고, 곁에 앉은 젊은 강사가 미소 지으며 지켜보고 있다" width="1600" height="900" style="width:100%;height:auto;border-radius:8px;" loading="lazy" decoding="async"></p>
+      <p style="margin:0 0 24px;font-size:13px;color:#718096;">빈 의자가 많은 교실에서도, 한 사람이 곁에 앉으면 배움이 시작됩니다.</p>
+
+      <h3>📊 이번 주 한눈에</h3>
+      <p>닷새 동안 <strong>69건</strong>의 기사를 읽었습니다. 국내 34건, 해외 35건입니다.</p>
+<svg viewBox="0 0 640 224" width="100%" role="img" aria-label="이번 주 일별 국내·해외 기사 수" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;max-width:640px;display:block;">
+<style>.lb{font-size:13px;fill:#4a5568}.nm{font-size:12px;fill:#fff;font-weight:700}.lg{font-size:12px;fill:#4a5568}</style>
+<text class="lb" x="68" y="35" text-anchor="end">12/14(월)</text>
+<rect x="78" y="20" width="246.0" height="22" rx="4" fill="#1B4F8A"/>
+<text class="nm" x="201.0" y="35" text-anchor="middle">7</text>
+<rect x="324.0" y="20" width="246.0" height="22" rx="4" fill="#F5A623"/>
+<text class="nm" x="447.0" y="35" text-anchor="middle">7</text>
+<text class="lb" x="580.0" y="35">14건</text>
+<text class="lb" x="68" y="69" text-anchor="end">12/15(화)</text>
+<rect x="78" y="54" width="246.0" height="22" rx="4" fill="#1B4F8A"/>
+<text class="nm" x="201.0" y="69" text-anchor="middle">7</text>
+<rect x="324.0" y="54" width="246.0" height="22" rx="4" fill="#F5A623"/>
+<text class="nm" x="447.0" y="69" text-anchor="middle">7</text>
+<text class="lb" x="580.0" y="69">14건</text>
+<text class="lb" x="68" y="103" text-anchor="end">12/16(수)</text>
+<rect x="78" y="88" width="210.9" height="22" rx="4" fill="#1B4F8A"/>
+<text class="nm" x="183.4" y="103" text-anchor="middle">6</text>
+<rect x="288.9" y="88" width="246.0" height="22" rx="4" fill="#F5A623"/>
+<text class="nm" x="411.9" y="103" text-anchor="middle">7</text>
+<text class="lb" x="544.9" y="103">13건</text>
+<text class="lb" x="68" y="137" text-anchor="end">12/17(목)</text>
+<rect x="78" y="122" width="246.0" height="22" rx="4" fill="#1B4F8A"/>
+<text class="nm" x="201.0" y="137" text-anchor="middle">7</text>
+<rect x="324.0" y="122" width="246.0" height="22" rx="4" fill="#F5A623"/>
+<text class="nm" x="447.0" y="137" text-anchor="middle">7</text>
+<text class="lb" x="580.0" y="137">14건</text>
+<text class="lb" x="68" y="171" text-anchor="end">12/18(금)</text>
+<rect x="78" y="156" width="246.0" height="22" rx="4" fill="#1B4F8A"/>
+<text class="nm" x="201.0" y="171" text-anchor="middle">7</text>
+<rect x="324.0" y="156" width="246.0" height="22" rx="4" fill="#F5A623"/>
+<text class="nm" x="447.0" y="171" text-anchor="middle">7</text>
+<text class="lb" x="580.0" y="171">14건</text>
+<rect x="78" y="196" width="12" height="12" rx="2" fill="#1B4F8A"/><text class="lg" x="96" y="206">국내</text>
+<rect x="148" y="196" width="12" height="12" rx="2" fill="#F5A623"/><text class="lg" x="166" y="206">해외</text>
+</svg>
+      <p style="margin-top:18px;">하루에 한 줄씩, 그날의 흐름을 이렇게 정리했습니다.</p>
+      <ul style="font-size:.95em;">
+        <li><strong>월</strong> — 국내는 예산·법제·학부모 현장에서, 해외는 빅테크에 대한 신뢰와 연령별 표준에서 같은 질문을 던졌습니다. AI 교육을 누구를 위해, 어떻게 설계할 것인가.</li>
+        <li><strong>화</strong> — AI교육 특구와 법제화, 국가 리터러시 과정은 빠르게 늘었습니다. 그러나 성패는 낮은 참여율과 학부모의 불신을 어떻게 푸느냐에 달려 있었습니다.</li>
+        <li><strong>수</strong> — 국내는 예산과 정책이 지자체·학교 단위로 퍼졌습니다. 해외에서는 어떻게 가르치고 어디까지 허용할지를 두고 지침 공백과 차단 논쟁이 함께 벌어졌습니다.</li>
+        <li><strong>목</strong> — 국내는 AI 윤리원칙을 다듬었습니다. 해외에서는 구글의 10억 달러 합의로 &lsquo;AI를 강요받지 않을 권리&rsquo;가 새 화두가 되었습니다.</li>
+        <li><strong>금</strong> — 국내는 전 연령 AI 교육 보급과 윤리 기준 정비가 함께 속도를 냈습니다. 해외는 AI를 얼마나 쓸지 학교와 학부모가 직접 고르는 논쟁으로 넘어갔습니다.</li>
+      </ul>
+
+      <h3>🔍 이번 주 흐름 세 가지</h3>
+      <ul>
+        <li><strong>구글, 학교에 &lsquo;끄는 스위치&rsquo;를 내주다</strong> — 뉴욕타임스는 <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5" target="_blank" rel="noopener">구글이 FTC와 10억 달러에 합의하고, 학교가 검색의 AI 기능을 끄거나 거부할 수 있게 허용한다</a>고 보도했습니다. 크리스천사이언스모니터는 이를 <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPRThVQW1UdDAwNjBoS0pBdUN5OFdTZGF0eFhPTzJKalBEQ2N1TC1FQWJNQUhVMlRvc3pCUmtMSW5BcEo1NzlETGVmajM4VThFYUZZV21fenZLU1hSN2RXd1JPR05lWUNPdTE0eTZoLVljd2dLdkJzX1kwdGZEVTdwV3VFNFZBM1RjcTJXWlB3M3M0aHU1Q1B3Vg?oc=5" target="_blank" rel="noopener">학교와 학부모가 제동을 건 끝에 얻어 낸 선택권</a>으로 읽었습니다. 앞선 날들의 소식이 이 합의로 이어졌습니다. 월요일에는 <a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcGIyQm5zN3pUUTdfMnJVeVFCWlZGckN2Rkkxdnh2MTVQck5tU1RyYjY2a3h1cnNIUXlETzQ5NE02TEk3dVRIbzVPN0JwbnM0Vi1NUUdIZGdWSS1oWEt2Tld1N2hwTnNmWXVDUkFFanFqc0pzbG02eUczNDlfVWk1MXdIMjhUdWtVZ1VpZ2lOcGJlbTg1LWEzNXpacUptV3puUFhnVGtnb1JrTkFxam1tVTBBRlE4VllON010UnhnRm1XR25hdFFxdg?oc=5" target="_blank" rel="noopener">50개 넘는 교육단체가 구글의 학교 AI 정책이 신뢰를 훼손했다며 변화를 요구</a>했습니다. 화요일에는 <a href="https://news.google.com/rss/articles/CBMigAJBVV95cUxNMmw1THRWTDV5RVVPNG1pQ0NfTVI3Q3daVXI4V2ctWVB5REk0bUJxbG1mbVh4Mmt5ZllxdFd5S0FqZTB6VVFYTzZUQUdraGNHNjRPZURmbVZFZHJDRG9lUVczeFlVN1lkMDRBSHp2NEpYRmxEOERXeFRWbnRKVDhiZERKZmt1Rm1USUs4TmRMR2QtMDZnQVFKZGU1Ujd3YlpuRlNLanc3UGxSaHZGWWFNc0dEMkJOdXBmRmkxM0p6c2lGY2NhUUFSdlZnUkRxUDFkZU1BSE1pUWNtdVh5M3l5SHZZd1Y2NnBnaEdabVBOYzZ0Qnc2VmJSQmVlMzhUZjM2?oc=5" target="_blank" rel="noopener">오클라호마 등 8개 주 학부모들이 구글을 상대로 소송</a>을 냈습니다. 보스턴 공립학교는 <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOY0pmNFd4cWZ3UE9EZk9QUG04S1BXNTRaeEFVRlNHSS1mYzhNNmJwamF2d1Z3ZFMzYzBEQnp4NUdCSTZIZW5qZkJhN1lSbWRHbDl2bE5EX05jbEE4SHEzeHo0YW5uZjhTQnZ2NWJYTHQ4UjZHMklSUFNsY1ZLbmFkMWd5THBmc1h6N0QwcmRB?oc=5" target="_blank" rel="noopener">학부모의 우려에 학생 구글 계정의 AI 기능을 차단</a>했고, 뉴욕시 공립학교는 <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVFUVERKNGMyTDlwWUQ2Z29SYldYc1pyRHZvZHNFXzhsRFVROWE2T05vZ3lfLUE3Nm5tYWtxbU9fZVhIMUNXWFZ0aktrTHBUNHlFQll2QW94ZGdBbWFUT0tUcElMT1NMb2VkNDM3NkN4ZGYtb3E0eThhVHhsbkZkZEJLM2RSM2d1M3piNThHQWp4QzRDZjJfdl9qM0nSAaIBQVVfeXFMTl9KZ3YzOW9vdV9PcWhjTmV6bDZxTjZZYmRtZmNKdXRaenlXbEhETXZrRXVPdFJFZFNlcUM3WTZwRl9KS3VMWndXZS04NW53Vy1rUlFiWlkyRThhamNiVEg5bEdrOFBGYXFpelNnRUtLN2hLUWxxZjZoekhueHRjLUJ4aVJrNEFqSWtDUnNTVDlJSkxXM043R1lDbFdBME13ZHJ3?oc=5" target="_blank" rel="noopener">중학교까지 AI 사용을 금지</a>하기로 했습니다. 대학생들도 <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPUF9KNWtLd1hQQ0doNksxNUtrbXFzeVNvNENOSUZ6UkI1QTJ6RTdycXVUUXZTcGNVZkl3NG92TUdadUt0YUVpZUZWeVdDMXNZb21CaUNRa0E1QUZpVmEwdV9jSGlZRF9qQzFiZVJOWlBTT21VN2FzeVI3enhmMU92NDdCNUNfQ1JXaE5tRTNXS0JBVE5hWWRwa2lKbjVoc0FqRTMwWWZkXzBOTV82UjYxaDRnNA?oc=5" target="_blank" rel="noopener">AI 확산 속도에 제동을 걸자는 성명</a>을 냈습니다. AI를 받을지 말지, 학교와 가정이 스스로 고르는 때가 왔습니다.<br/><br/></li>
+        <li><strong>판별기 하나로 학생을 판단하지 않는다</strong> — 교육부는 <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aaF9OVzlVd3FYWmRDZF9vR21YTGdqdWx5Q05MQ3huTFh6WEZyc0VfbEY0bWZGbVpKa25WR05tcHQzZUlqcWRnNkNTVXZtamRlejA0LS1GbXNlUdIBX0FVX3lxTE9WNWE1LUtTYkNUR205b0pQazVtVjlucUY0LWVRUG5qcWpCazl5UGlpY3pxelNPa2dNOWVkWDIwR1p4RERtalpSRkltUG9Demt5X01Hcmg4RU5RSzh5YVM0?oc=5" target="_blank" rel="noopener">교육 분야 AI 윤리원칙을 고치며 &lsquo;AI 판별 결과만으로 부정행위를 확정할 수 없다&rsquo;고 명시</a>했습니다. 개정 시안의 골자는 <a href="https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1RN0ZSSzktUDFtZG5YX3h3SmIzN0hBWm9LckRnNlVvemhPQXJrWVp0R2NGTjRBOGhNdzc5UHFXT0RvclU?oc=5" target="_blank" rel="noopener">인간 중심과 공정성 강화</a>입니다. 규칙은 다른 쪽에서도 단단해졌습니다. <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE1pUVlHanFfYzQ3bnpPNmJIckNEUDhWTmlzcUdBX1gybk40MkN6VjVPTUFKcVM5bUlJMDlQSE5RbzdBSzNrZVk5RDY0cWRjdUVZZ0wzRjJxR1FDaFIyQV9LcTc2LVRxQlpiRnBUVEVfV21uQdIBckFVX3lxTE1pUVlHanFfYzQ3bnpPNmJIckNEUDhWTmlzcUdBX1gybk40MkN6VjVPTUFKcVM5bUlJMDlQSE5RbzdBSzNrZVk5RDY0cWRjdUVZZ0wzRjJxR1FDaFIyQV9LcTc2LVRxQlpiRnBUVEVfV21uQQ?oc=5" target="_blank" rel="noopener">AI 부정행위가 적발되면 수능 응시를 최대 10년 제한하는 법 개정안</a>이 국회를 통과했습니다. 대학별 고사에서는 <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ranZJM3RBMUlVYUZrZUxhWHRZRU9GZjV2bEZNMFJVUE5rVjRBNXJ3MC1WMnRjOFQwRjd0R285cmhMM29vekVaRGFBVGR5enBaMjRNNVBZZnJaUQ?oc=5" target="_blank" rel="noopener">스마트안경과 초소형 카메라를 쓴 AI 부정행위 4건</a>이 적발되었습니다. 한편 <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5wQUVFOEVkTWx2eUdVd09DaS1SbkNKc3A1TDJLSzh6eUpUWERmQmh6TXpydGtiTGs0NnYtQmNFRmRQaFRJMllRYTdtWGxtbjVWMnNpTWF6dC0tWnVXYWxKeGUyX1FEOTZnTWfSAW9BVV95cUxNQ2JMaFlqaWFlcDVCV2xZMl84VVBCMjVGbTYxcnlWZjQ2Zm9YdnZtUFFrbW51bnlybHdOcnEzcExfa2FxS0NNdHN3TmVRb1dsT2QzY19EUzhIb2h4QUZER05kcTFHcF9hRkxDRDR4eG8?oc=5" target="_blank" rel="noopener">과제에 AI를 쓰라고 하면서 부정행위 대책은 재탕</a>이라는 비판도 나왔습니다. 미국 뉴욕주립대(SUNY)는 <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGZybHBUbVFyeDVmazVmMV9tU0V3d0tWbEoxRUpxaFNGS19ONENnVGpacGZvSlc0RUJQLUF2MlRCQTB1QmQ5ZVpjZVQ0b0lTNnp4YkpVd0tKZ251bEI1czRpXzB1X25EY192RG5ZQWpxRmhXQ0FYZWpYSy1QNGFGakMxTC1rcDh4bU8xMDF5UzlHQk9TR25CUHllN1VfRVNFUTBrc2lHdVFwSHJ1ZXdWcw?oc=5" target="_blank" rel="noopener">투명성과 사용 규제에 초점을 둔 새 AI 정책</a>을 승인했습니다. 처벌은 무거워지고, 판단은 사람에게 돌아왔습니다. 기계가 의심을 말해도, 마지막 판단은 학생을 아는 사람이 해야 한다는 뜻입니다.<br/><br/></li>
+        <li><strong>강좌는 열렸는데, 자리는 비어 있다</strong> — Education Week는 <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNWHZ5OFdpTzFxaWVjY3l6MEx2OFBNYVNNc2dTUzdEdGk3R0lSZDJYM0NQbldmMmRyckJoay1kYUZUaDUyU1VwdVU5YmtzZW5fLUpGSmlMVWtPTTZrTGFoOEdOOV94NURvaGczYjRrSjVaSFl2clBLcDVHNjlLR1BwWlVtOHE2clBad0FFYzhrb3lLb0pzZXdiV1dmNy1QbVNTY1I1SWVCVkU4NnZJUExCQUdrYzFfV1AxMEoxekNn?oc=5" target="_blank" rel="noopener">미국 고등학교의 AI·컴퓨터과학 과목은 늘었지만 수강생은 저조하다</a>고 전했습니다. District Administration도 <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPOW5EbmRZNVpLVjBnWXQxekxmSWFXM1BtZzAteER3Vm1QaGdhNXV0YmkwYTVGc0RBX2ZsTm1oYVMwdDd0Uk9fWlEzOXFuTWJPLWNDaDB3TjVUTlZzSkdad1l4Q0RtNjZTU1JsZGZoeTh3N3dsR1c0ZmZOYTZ0dUVqQk1kXzg2RzUyVEFtcExJTTRocV9xSEE?oc=5" target="_blank" rel="noopener">AI 강좌는 느는데 학생들은 어디 있느냐</a>고 물었습니다. 국내에서도 <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1tUGJta0loaV9CSThOZE0xVDBRanpORTZIQThtNDFLZVo0MGtpb1U4VnlmSUtmaDRzZEdra2VMT0tHd3ExMzJLbXFfcDJ0aVlvcVVMZnFEeVhhaGpFS01MTS1pOFUzOFRHQWswSw?oc=5" target="_blank" rel="noopener">EBS의 무료 AI 학습 플랫폼 &lsquo;AI이솦&rsquo;의 참여율이 저조하다</a>는 지적이 나왔습니다. 가르칠 사람도 모자랍니다. 켄터키주에서는 <a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeVlsc3lmM3pqZlVyU3ZrblNwSEstRThvVjhHVWJ0b0oydFk3dTUxZ2hSdTZWVUNoZWpyeWgwamVkbUNRRmxIT2tWeFpuUkYxUmJPbS1RSlB0OFF3QVJLNTVLTVRBdndVNkZDMHFjaGdMQTNyQTVFMWJaRjhud25GZTItTHN6U1FJbVpwZldmMlg5U2pYdVZJY2VITWNSWDFOT0MtMll0bzdTWlczSEE1eUd1Q2NJNUVpdFN5N01IVmtDQ01mNXg1d0ZWaWUxSUVOc09Xcy1SWQ?oc=5" target="_blank" rel="noopener">거의 모든 학군에 AI가 있지만, 교사에게 사용 지침을 주는 학군은 4분의 1도 안 됩니다</a>. EBS는 <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQbXowWEZwNS1WQUl5b0tFX1hMMXVZb19BbFhUcDdaVWdlc3VZa3lkd1pLdVJHN3RZUy1ESDhta1VQVWNkNTVHNGZzb0gwX3NtaWpqS25ZclFLOVNPb1pnVmNPeDJPQ1ZTZko2dEFVUC14NjBidHVwRkY3UlhpZHhlTW5rblVneUdWaEFoMUVsaXRhaDVhd29IYi1wcTk?oc=5" target="_blank" rel="noopener">정보 선생님도 없는 학교</a>의 현실을 비췄습니다. 반대로 사람이 곁에 앉은 곳에서는 배움이 넓어졌습니다. 서울AI재단은 <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IbGhZc1lodDByeEFnTm9scWlTUFl4S2RNWXRTYjAyTkd5MTNmNVN0b3FFQVJOdUpoSVZ2REx6SjlfMm13azZPa1h6RXhqOWNGRHNhZ1M4V1VFOWl0?oc=5" target="_blank" rel="noopener">98세 교육생을 포함해 1만306명에게 AI·디지털 교육</a>을 했습니다. 수원시는 <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlSW9OcjdjQ01CN2I1cmFFNFV1RkNva3pSb1MzWXVHeDJJQ28tTUo2SENyb0FuSVJ2ZXlZMDhqTXZ1TU55Q25TZEVTQQ?oc=5" target="_blank" rel="noopener">시민 강사인 제1기 &lsquo;AI 티처&rsquo;</a>를 배출했습니다. 문을 여는 일과 곁에 앉는 일은 같은 일이 아니었습니다.</li>
+      </ul>
+
+      <h3>📊 주제별로 나누어 보면</h3>
+      <p>사무국이 69건을 여덟 가지 주제로 나누어 보았습니다.</p>
+<svg viewBox="0 0 640 260" width="100%" role="img" aria-label="이번 주 기사 주제별 분포" xmlns="http://www.w3.org/2000/svg" style="font-family:inherit;max-width:640px;display:block;">
+<style>.lb{font-size:13px;fill:#4a5568}.ct{font-size:13px;fill:#1a1a2e;font-weight:700}</style>
+<text class="lb" x="140" y="29" text-anchor="end">정책·가이드라인</text>
+<rect x="150" y="15" width="430.0" height="20" rx="4" fill="#1B4F8A"/>
+<text class="ct" x="588.0" y="29">15</text>
+<text class="lb" x="140" y="59" text-anchor="end">리터러시 제도화</text>
+<rect x="150" y="45" width="315.3" height="20" rx="4" fill="#1B4F8A"/>
+<text class="ct" x="473.3" y="59">11</text>
+<text class="lb" x="140" y="89" text-anchor="end">현장·체험·진로</text>
+<rect x="150" y="75" width="286.7" height="20" rx="4" fill="#1B4F8A"/>
+<text class="ct" x="444.7" y="89">10</text>
+<text class="lb" x="140" y="119" text-anchor="end">기업·직장 AI교육</text>
+<rect x="150" y="105" width="258.0" height="20" rx="4" fill="#7a9cc6"/>
+<text class="ct" x="416.0" y="119">9</text>
+<text class="lb" x="140" y="149" text-anchor="end">사고력·정서·의존 경고</text>
+<rect x="150" y="135" width="200.7" height="20" rx="4" fill="#7a9cc6"/>
+<text class="ct" x="358.7" y="149">7</text>
+<text class="lb" x="140" y="179" text-anchor="end">격차·형평</text>
+<rect x="150" y="165" width="172.0" height="20" rx="4" fill="#7a9cc6"/>
+<text class="ct" x="330.0" y="179">6</text>
+<text class="lb" x="140" y="209" text-anchor="end">안전·개인정보</text>
+<rect x="150" y="195" width="172.0" height="20" rx="4" fill="#7a9cc6"/>
+<text class="ct" x="330.0" y="209">6</text>
+<text class="lb" x="140" y="239" text-anchor="end">교사·리더의 역할</text>
+<rect x="150" y="225" width="143.3" height="20" rx="4" fill="#7a9cc6"/>
+<text class="ct" x="301.3" y="239">5</text>
+</svg>
+      <p style="margin-top:14px;">이번 주 첫째는 다시 <strong>정책·가이드라인</strong>으로 15건이었습니다. 지난주 12건보다 늘어 한 주 만에 첫째 자리로 돌아왔습니다. 윤리원칙 개정, 부정행위 처벌, 교육청의 내년 계획이 겹쳤습니다. 지난주 첫째였던 리터러시 제도화는 13건에서 11건으로 줄어 둘째가 되었습니다. 가장 크게 늘어난 것은 <strong>현장·체험·진로</strong>(6건→10건)입니다. 학부모 특강, 진로체험 기관, 그리고 수강생이 오지 않는 AI 강좌 소식이 여기에 들었습니다. 기업·직장 AI교육은 10건에서 9건, 격차·형평과 안전·개인정보는 각각 7건에서 6건으로 조금 줄었습니다. 사고력·정서·의존 경고는 7건 그대로였고, 교사·리더의 역할은 7건에서 5건으로 줄었습니다. 규칙과 자리는 늘었는데, 그 자리에 앉아 줄 사람의 이야기는 오히려 적었던 한 주였습니다.</p>
+
+      <h3>💬 사무국장의 생각</h3>
+      <p>세 흐름을 한 줄로 잇는다면 이렇습니다. <strong>이번 주 우리는 AI를 끄는 스위치와 AI를 가려내는 기준을 손에 넣었습니다. 그러나 스위치도 기준도 아이 곁에 앉아 주지는 않습니다.</strong></p>
+      <p>끌 수 있는 권리는 소중합니다. 학부모와 학교가 오래 요구해 온 것이고, 이번 주에 그 요구가 실제 합의가 되었습니다. 교육부가 판별기만으로 학생을 판단하지 않겠다고 적은 것도 반가운 일입니다. 다만 끄는 것은 시작일 뿐입니다. AI를 끈 교실에서도, 켠 교실에서도 학생은 결국 스스로 묻고 판단하는 법을 배워야 합니다. 그것은 스위치가 가르치지 못합니다. 사람이 가르칩니다.</p>
+      <p>이번 주 가장 오래 붙든 기사는 98세 교육생 소식이었습니다. 무료 플랫폼에는 자리가 비어 있는데, 아흔여덟 어르신은 배우는 자리에 나왔습니다. 수원에서는 시민이 시민을 가르치는 강사가 나왔습니다. 좋은 도구가 사람을 모으는 것이 아니라, 곁에 앉는 사람이 사람을 모은다는 것을 다시 생각했습니다.</p>
+      <p>티움이 모집 중인 <a href="future-academy.html#fa2">제2기 미래아카데미</a>도 혼자 듣는 강좌가 아닙니다. 기준을 먼저 세우고, 문제를 탐색하고, 해결책을 팀원들과 함께 찾는 12주 과정입니다. 접수는 12월 28일까지입니다.</p>
+      <p>그래서 이번 주에는 한 가지만 해 보시면 좋겠습니다. 주변에 AI를 어려워하는 한 분 곁에 십 분만 앉아 보십시오. 대신 해 드리지 말고, 그분이 직접 묻게 해 보십시오. 그 십 분이 어떤 강좌보다 오래 남을 수 있습니다.</p>
+      <p>다음 주에도 이 자리에서 뵙겠습니다.</p>
+
+      <h3>📎 이번 주 출처</h3>
+      <ul style="font-size:.92em;line-height:1.75;">
+        <li><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5" target="_blank" rel="noopener">구글, 10억 달러 FTC 합의로 학생들에게 'AI 없는 검색' 허용</a> <span style="color:#718096;font-size:.86em;">· The New York Times · 12/17</span></li>
+        <li><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPRThVQW1UdDAwNjBoS0pBdUN5OFdTZGF0eFhPTzJKalBEQ2N1TC1FQWJNQUhVMlRvc3pCUmtMSW5BcEo1NzlETGVmajM4VThFYUZZV21fenZLU1hSN2RXd1JPR05lWUNPdTE0eTZoLVljd2dLdkJzX1kwdGZEVTdwV3VFNFZBM1RjcTJXWlB3M3M0aHU1Q1B3Vg?oc=5" target="_blank" rel="noopener">학교·학부모, 구글의 AI 기능에 제동…이제는 선택권</a> <span style="color:#718096;font-size:.86em;">· The Christian Science Monitor · 12/18</span></li>
+        <li><a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcGIyQm5zN3pUUTdfMnJVeVFCWlZGckN2Rkkxdnh2MTVQck5tU1RyYjY2a3h1cnNIUXlETzQ5NE02TEk3dVRIbzVPN0JwbnM0Vi1NUUdIZGdWSS1oWEt2Tld1N2hwTnNmWXVDUkFFanFqc0pzbG02eUczNDlfVWk1MXdIMjhUdWtVZ1VpZ2lOcGJlbTg1LWEzNXpacUptV3puUFhnVGtnb1JrTkFxam1tVTBBRlE4VllON010UnhnRm1XR25hdFFxdg?oc=5" target="_blank" rel="noopener">구글 학교 AI 정책, '신뢰 훼손'…50개 이상 교육단체 변화 요구</a> <span style="color:#718096;font-size:.86em;">· Education Week · 12/14</span></li>
+        <li><a href="https://news.google.com/rss/articles/CBMigAJBVV95cUxNMmw1THRWTDV5RVVPNG1pQ0NfTVI3Q3daVXI4V2ctWVB5REk0bUJxbG1mbVh4Mmt5ZllxdFd5S0FqZTB6VVFYTzZUQUdraGNHNjRPZURmbVZFZHJDRG9lUVczeFlVN1lkMDRBSHp2NEpYRmxEOERXeFRWbnRKVDhiZERKZmt1Rm1USUs4TmRMR2QtMDZnQVFKZGU1Ujd3YlpuRlNLanc3UGxSaHZGWWFNc0dEMkJOdXBmRmkxM0p6c2lGY2NhUUFSdlZnUkRxUDFkZU1BSE1pUWNtdVh5M3l5SHZZd1Y2NnBnaEdabVBOYzZ0Qnc2VmJSQmVlMzhUZjM2?oc=5" target="_blank" rel="noopener">오클라호마 등 8개 주 학부모들, 학교 내 AI 놓고 구글 상대 소송</a> <span style="color:#718096;font-size:.86em;">· Duncan Banner · 12/15</span></li>
+        <li><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOY0pmNFd4cWZ3UE9EZk9QUG04S1BXNTRaeEFVRlNHSS1mYzhNNmJwamF2d1Z3ZFMzYzBEQnp4NUdCSTZIZW5qZkJhN1lSbWRHbDl2bE5EX05jbEE4SHEzeHo0YW5uZjhTQnZ2NWJYTHQ4UjZHMklSUFNsY1ZLbmFkMWd5THBmc1h6N0QwcmRB?oc=5" target="_blank" rel="noopener">보스턴 공립학교, 학부모 우려에 학생 구글 계정 AI 기능 차단</a> <span style="color:#718096;font-size:.86em;">· The Boston Globe · 12/16</span></li>
+        <li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aaF9OVzlVd3FYWmRDZF9vR21YTGdqdWx5Q05MQ3huTFh6WEZyc0VfbEY0bWZGbVpKa25WR05tcHQzZUlqcWRnNkNTVXZtamRlejA0LS1GbXNlUdIBX0FVX3lxTE9WNWE1LUtTYkNUR205b0pQazVtVjlucUY0LWVRUG5qcWpCazl5UGlpY3pxelNPa2dNOWVkWDIwR1p4RERtalpSRkltUG9Demt5X01Hcmg4RU5RSzh5YVM0?oc=5" target="_blank" rel="noopener">교육부, AI 윤리원칙 개정…"AI 판별 결과만으로 부정행위 확정 안 돼"</a> <span style="color:#718096;font-size:.86em;">· 경향신문 · 12/17</span></li>
+        <li><a href="https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1RN0ZSSzktUDFtZG5YX3h3SmIzN0hBWm9LckRnNlVvemhPQXJrWVp0R2NGTjRBOGhNdzc5UHFXT0RvclU?oc=5" target="_blank" rel="noopener">교육부, 교육분야 AI 윤리원칙 개정안 시안 발표...인간중심·공정성 강화</a> <span style="color:#718096;font-size:.86em;">· IBS뉴스 · 12/18</span></li>
+        <li><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE1pUVlHanFfYzQ3bnpPNmJIckNEUDhWTmlzcUdBX1gybk40MkN6VjVPTUFKcVM5bUlJMDlQSE5RbzdBSzNrZVk5RDY0cWRjdUVZZ0wzRjJxR1FDaFIyQV9LcTc2LVRxQlpiRnBUVEVfV21uQdIBckFVX3lxTE1pUVlHanFfYzQ3bnpPNmJIckNEUDhWTmlzcUdBX1gybk40MkN6VjVPTUFKcVM5bUlJMDlQSE5RbzdBSzNrZVk5RDY0cWRjdUVZZ0wzRjJxR1FDaFIyQV9LcTc2LVRxQlpiRnBUVEVfV21uQQ?oc=5" target="_blank" rel="noopener">교육부 소관 「고등교육법」 개정안 국회 통과…AI 부정행위 수능 최대 10년 응시 제한</a> <span style="color:#718096;font-size:.86em;">· 테크데일리 · 12/14</span></li>
+        <li><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5wQUVFOEVkTWx2eUdVd09DaS1SbkNKc3A1TDJLSzh6eUpUWERmQmh6TXpydGtiTGs0NnYtQmNFRmRQaFRJMllRYTdtWGxtbjVWMnNpTWF6dC0tWnVXYWxKeGUyX1FEOTZnTWfSAW9BVV95cUxNQ2JMaFlqaWFlcDVCV2xZMl84VVBCMjVGbTYxcnlWZjQ2Zm9YdnZtUFFrbW51bnlybHdOcnEzcExfa2FxS0NNdHN3TmVRb1dsT2QzY19EUzhIb2h4QUZER05kcTFHcF9hRkxDRDR4eG8?oc=5" target="_blank" rel="noopener">AI 쓰라면서… 과제 부정행위 대책은 재탕</a> <span style="color:#718096;font-size:.86em;">· 머니투데이 · 12/17</span></li>
+        <li><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNWHZ5OFdpTzFxaWVjY3l6MEx2OFBNYVNNc2dTUzdEdGk3R0lSZDJYM0NQbldmMmRyckJoay1kYUZUaDUyU1VwdVU5YmtzZW5fLUpGSmlMVWtPTTZrTGFoOEdOOV94NURvaGczYjRrSjVaSFl2clBLcDVHNjlLR1BwWlVtOHE2clBad0FFYzhrb3lLb0pzZXdiV1dmNy1QbVNTY1I1SWVCVkU4NnZJUExCQUdrYzFfV1AxMEoxekNn?oc=5" target="_blank" rel="noopener">고등학교 AI·컴퓨터과학 과목 늘었지만 수강생은 저조</a> <span style="color:#718096;font-size:.86em;">· Education Week · 12/14</span></li>
+        <li><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1tUGJta0loaV9CSThOZE0xVDBRanpORTZIQThtNDFLZVo0MGtpb1U4VnlmSUtmaDRzZEdra2VMT0tHd3ExMzJLbXFfcDJ0aVlvcVVMZnFEeVhhaGpFS01MTS1pOFUzOFRHQWswSw?oc=5" target="_blank" rel="noopener">EBS AI이솦, 무료 AI 교실은 열렸는데 왜 아직 아무도 앉지 않는가</a> <span style="color:#718096;font-size:.86em;">· 파이낸스투데이 · 12/15</span></li>
+        <li><a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeVlsc3lmM3pqZlVyU3ZrblNwSEstRThvVjhHVWJ0b0oydFk3dTUxZ2hSdTZWVUNoZWpyeWgwamVkbUNRRmxIT2tWeFpuUkYxUmJPbS1RSlB0OFF3QVJLNTVLTVRBdndVNkZDMHFjaGdMQTNyQTVFMWJaRjhud25GZTItTHN6U1FJbVpwZldmMlg5U2pYdVZJY2VITWNSWDFOT0MtMll0bzdTWlczSEE1eUd1Q2NJNUVpdFN5N01IVmtDQ01mNXg1d0ZWaWUxSUVOc09Xcy1SWQ?oc=5" target="_blank" rel="noopener">켄터키주 거의 모든 학군에 AI 있지만, 교사에게 사용법 알려주는 곳은 4곳 중 1곳도 안 돼</a> <span style="color:#718096;font-size:.86em;">· Louisville Public Media · 12/16</span></li>
+        <li><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IbGhZc1lodDByeEFnTm9scWlTUFl4S2RNWXRTYjAyTkd5MTNmNVN0b3FFQVJOdUpoSVZ2REx6SjlfMm13azZPa1h6RXhqOWNGRHNhZ1M4V1VFOWl0?oc=5" target="_blank" rel="noopener">서울AI재단, 1만306명에 AI·디지털 교육…98세 교육생도 참여</a> <span style="color:#718096;font-size:.86em;">· 뉴스핌 · 12/18</span></li>
+        <li><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlSW9OcjdjQ01CN2I1cmFFNFV1RkNva3pSb1MzWXVHeDJJQ28tTUo2SENyb0FuSVJ2ZXlZMDhqTXZ1TU55Q25TZEVTQQ?oc=5" target="_blank" rel="noopener">수원특례시, 제1기 AI 티처(시민 강사) 배출…시민 주도 AI 교육 확산</a> <span style="color:#718096;font-size:.86em;">· 더코리아 · 12/18</span></li>
+      </ul>
+
+      <p style="margin-top:22px;padding:14px 16px;background:#f7f9fc;border-radius:8px;font-size:.86em;color:#5e6b7d;line-height:1.75;">티움 위클리는 매일 아침 AI가 국내외 뉴스를 추려 정리한 브리핑을, 사무국이 한 주 단위로 다시 읽고 흐름과 생각을 더해 씁니다. 기사 내용은 각 원문을 기준으로 하며, 주제 분류와 판단은 사무국의 것입니다.</p>
+
+      <p style="margin-top:24px;">감사합니다.<br><strong>사단법인 티움 사무국장 최주안 드림</strong></p>
+`,
+  },
+
+  {
     id:      'wk-2026-50',
     issue:   13,
     period:  '2026-12-07/2026-12-11',
