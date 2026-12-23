@@ -196,7 +196,9 @@
     const deleted = new Set(ls(K.del, '[]').map(String));
     const edits   = ls(K.edit, '{}');
     const added   = ls(K.add,  '[]');
-    const apply   = p => edits[String(p.id)] ? Object.assign({}, p, edits[String(p.id)]) : p;
+    // 큐레이션 글(cur1~)은 매주 같은 번호를 다시 쓴다 — 지금 글보다 먼저 저장된 수정본은 지난 글의 것이므로 덮어쓰지 않는다
+    const stale   = (p, e) => /^cur\d+$/.test(String(p.id)) && e.date && p.date && e.date < p.date;
+    const apply   = p => { const e = edits[String(p.id)]; return e && !stale(p, e) ? Object.assign({}, p, e) : p; };
     const base    = CFG.posts.filter(p => !deleted.has(String(p.id))).map(apply);
     const extra   = added.filter(p => !deleted.has(String(p.id))).map(apply);
     return [...extra, ...base];
