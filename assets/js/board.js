@@ -224,7 +224,7 @@
     const tbody = document.getElementById('boardBody');
 
     if (!rows.length) {
-      tbody.innerHTML = '<tr><td colspan="5"><div class="board-empty">게시글이 없습니다.</div></td></tr>';
+      tbody.innerHTML = '<tr><td colspan="4"><div class="board-empty">게시글이 없습니다.</div></td></tr>';
     } else {
       let n = list.length - start;
       tbody.innerHTML = rows.map(p => {
@@ -242,7 +242,6 @@
               </span>` : ''}
           </td>
           <td class="col-date">${escHtml(p.date)}</td>
-          <td class="col-views">${escHtml(p.views)}</td>
         </tr>`;
       }).join('');
     }
@@ -397,18 +396,12 @@
   window.bOpenPost = function (id) {
     const p = getAllPosts().find(x => String(x.id) === String(id));
     if (!p) return;
-    p.views++;
-    const added = ls(K.add, '[]');
-    const edits = ls(K.edit, '{}');
-    const inA = added.find(x => String(x.id) === String(id));
-    if (inA) { inA.views = p.views; lsSet(K.add, added); }
-    else { edits[String(id)] = Object.assign(edits[String(id)]||{}, { views: p.views }); lsSet(K.edit, edits); }
+    // 조회수는 표시하지 않는다(2026-12-24) — 방문자 브라우저마다 따로 셌을 뿐 실제 집계가 아니었다
 
     document.getElementById('modalMeta').innerHTML = `
       <span class="board-badge badge-${escHtml(p.category)}">${escHtml(p.categoryLabel)}</span>
       <span class="meta-author">${escHtml(p.author)}</span>
-      <span class="meta-date">${escHtml(p.date)}</span>
-      <span class="meta-views">조회 ${escHtml(p.views)}</span>`;
+      <span class="meta-date">${escHtml(p.date)}</span>`;
     document.getElementById('modalTitle').textContent = cleanText(bestTitle(p));
     renderPostContent(p.content);
 
