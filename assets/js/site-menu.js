@@ -122,7 +122,7 @@
            'TIEUM is a nonprofit educational organization that connects AI technology with universal human values to empower the next generation.'],
     social: [
       ['https://www.youtube.com/@tieum.official',                   '유튜브', 'YouTube', 'youtube'],
-      ['https://www.instagram.com/tieum_official/',              '인스타그램', 'Instagram', 'instagram'],
+      ['https://www.instagram.com/tieum.official/',              '인스타그램', 'Instagram', 'instagram'],
       ['https://blog.naver.com/tieum0421',                       '네이버 블로그', 'Naver Blog', 'naver']
     ],
     columns: [
