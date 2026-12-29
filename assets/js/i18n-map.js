@@ -26,6 +26,7 @@ window.KO2EN = {
  "1/9(토)": "Jan 9 (Sat)",
  "개강": "First session",
  "지원서에는 지원 동기, 관심 분야에서 풀고 싶은 문제, 나의 삶의 기준, 공동체와 함께하는 나, 네 가지를 한두 문장씩만 적어 주시면 됩니다. 자세한 이야기는 화상 인터뷰(15~20분)에서 나눕니다.": "The application asks four short questions, one or two sentences each: why you are applying, the problem you want to solve in your field of interest, the standards you live by, and yourself within a community. We talk through the details in a 15–20 minute video interview.",
+ "인터뷰 시간이 맞지 않으면 미래아카데미 운영팀과 상의해 조율할 수 있습니다.": "If the interview times do not suit you, the Future Academy team can arrange another time with you.",
  "접수 기간은 2027년 1월 4일(월)까지로 연장되었습니다. 지원서 작성에는 15분쯤 걸립니다. 일정과 강사는 사정에 따라 바뀔 수 있습니다.": "The application deadline has been extended to Mon, Jan 4, 2027. The application takes about 15 minutes. Schedule and faculty may change.",
  "지인에게 추천할 의향이 있다": "would recommend it to a friend",
  "“혼자였다면 절대 도달하지 못했을 시야의 확장을 선물해 준, 가장 실질적인 프로그램이었습니다.”": "“The most practical program I've attended — it widened my view in ways I could never have reached on my own.”",
