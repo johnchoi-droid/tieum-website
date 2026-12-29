@@ -347,6 +347,35 @@
       margin: 12px 2px 0; font-size: .88rem; color: #5e6b7d; line-height: 1.7;
     }
 
+    /* 강의 영상 카드 */
+    #fa-lectures { scroll-margin-top: 90px; }
+    .fa2 .fa2-lec-link { color: #ffce85; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+    .fa-lec-lead { font-size: .92rem; color: #5e6b7d; line-height: 1.7; margin: 0; word-break: keep-all; }
+    .fa-lec-h { font-size: .95rem; font-weight: 700; color: #1B4F8A; margin: 20px 0 10px; }
+    .fa-lec-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px 12px; }
+    .fa-lec { display: block; text-decoration: none; color: #1a1a2e; }
+    .fa-lec-img { position: relative; display: block; border-radius: 10px; overflow: hidden; background: #1a1a2e; }
+    .fa-lec-img img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+    .fa-lec-img::after { content: "▶\FE0E"; position: absolute; right: 8px; top: 8px; width: 30px; height: 30px; border-radius: 50%; background: rgba(26,26,46,.82); color: #fff; font-size: .74rem; line-height: 30px; text-align: center; text-indent: 2px; }
+    .fa-lec-txt { display: block; padding: 8px 2px 0; word-break: keep-all; }
+    .fa-lec-txt b { display: block; font-size: .8rem; font-weight: 700; color: #1B4F8A; line-height: 1.45; }
+    .fa-lec-txt span { display: block; font-size: .88rem; font-weight: 600; line-height: 1.5; margin-top: 2px; }
+    .fa-lec:hover .fa-lec-txt span { text-decoration: underline; text-underline-offset: 3px; }
+    .fa-lec:focus-visible { outline: 3px solid #F5A623; outline-offset: 3px; border-radius: 10px; }
+    .fa-lec-dlg { border: 0; padding: 0; margin: auto; background: #1a1a2e; border-radius: 14px; overflow: hidden; width: min(92vw, 400px, calc((100vh - 110px) * .5625)); }
+    .fa-lec-dlg::backdrop { background: rgba(10,14,28,.78); }
+    .fa-lec-frame { aspect-ratio: 9/16; background: #000; }
+    .fa-lec-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+    .fa-lec-bar { display: flex; justify-content: space-between; align-items: center; padding: 8px 14px; font-size: .86rem; }
+    .fa-lec-bar a { color: #ffce85; }
+    .fa-lec-bar button { min-height: 40px; padding: 0 16px; border: 1px solid rgba(255,255,255,.4); border-radius: 999px; background: none; color: #fff; font: inherit; cursor: pointer; }
+    @media (max-width: 640px) {
+      .fa-lec-grid { grid-template-columns: 1fr; gap: 10px; }
+      .fa-lec { display: grid; grid-template-columns: 92px 1fr; gap: 12px; align-items: center; }
+      .fa-lec-txt { padding: 0; }
+      .fa-lec-img::after { right: 4px; top: 4px; width: 22px; height: 22px; line-height: 22px; font-size: .56rem; }
+    }
+
     .fa-press {
       display: flex; flex-direction: column; gap: 6px;
       background: #f7f9fc; border: 1px solid #e2e8f0; border-left: 4px solid #1B4F8A;
@@ -494,7 +523,8 @@
       <p style="margin-top:14px;"><strong style="color:#fff;">새로 생긴 리더십 코칭</strong> — 강의가 아니라 훈련입니다. 하루 계획 세우기, 관심 분야 정보 모으기 같은 생활 습관에서 시작해 도전하는 힘과 마음 관리까지 다룹니다.</p>
 
       <h3>함께하는 강사진</h3>
-      <p>조평세 박사 · 정승인 대표 · 최지혜 대표 · 김형석 전 독립기념관장 · 함재봉 전 아산정책연구원장 · 김수연 교수 · 서응교 교수 · 임진기 상임대표 · 고봉익 이사장, 그리고 분야 강사를 계속 모시고 있습니다.</p>
+      <p>조평세 박사 · 정승인 대표 · 최지혜 (국제공인모금전문가, CFRE) · 김형석 전 독립기념관장 · 함재봉 전 아산정책연구원장 · 김수연 교수 · 서응교 교수 · 임진기 상임대표 · 고봉익 이사장, 그리고 분야 강사를 계속 모시고 있습니다.</p>
+      <p><a class="fa2-lec-link" href="#fa-lectures">강의 영상 17편 미리 보기 ↓</a></p>
 
       <div class="fa2-cta">
         <a class="fa2-btn" href="https://forms.gle/avD5hpeuxzkZ794T7" target="_blank" rel="noopener">제2기 지원서 작성하기 →</a>
@@ -503,6 +533,39 @@
       </div>
       <p class="fa2-note">접수 기간은 2027년 1월 4일(월)까지로 연장되었습니다. 지원서 작성에는 15분쯤 걸립니다. 일정과 강사는 사정에 따라 바뀔 수 있습니다.</p>
     </section>
+
+    <!-- 1기 강의 영상 (2026-12-29) -->
+    <div class="fa-section" id="fa-lectures">
+      <h2 class="fa-section-title"><span>▶️</span> 강의 영상 미리 보기</h2>
+      <p class="fa-lec-lead">1기 강의에서 뽑은 20초~2분짜리 영상 17편입니다. 궁금한 강사부터 골라 보세요.</p>
+      <h3 class="fa-lec-h">2기에도 함께하는 강사</h3>
+      <div class="fa-lec-grid">
+        <a class="fa-lec" href="https://youtu.be/WCrVqL69wh8" data-yt="WCrVqL69wh8" target="_blank" rel="noopener"><span class="fa-lec-img"><img src="assets/images/fa-lectures/WCrVqL69wh8.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="fa-lec-txt"><b>조평세 박사</b><span>보수주의가 미국 혁명은 찬성하고 프랑스 혁명은 반대한 이유</span></span></a>
+        <a class="fa-lec" href="https://youtu.be/VW5eWmLYAlA" data-yt="VW5eWmLYAlA" target="_blank" rel="noopener"><span class="fa-lec-img"><img src="assets/images/fa-lectures/VW5eWmLYAlA.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="fa-lec-txt"><b>조평세 박사</b><span>북한은 극좌일까, 극우일까</span></span></a>
+        <a class="fa-lec" href="https://youtu.be/hVN30c-emaI" data-yt="hVN30c-emaI" target="_blank" rel="noopener"><span class="fa-lec-img"><img src="assets/images/fa-lectures/hVN30c-emaI.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="fa-lec-txt"><b>최지혜 (국제공인모금전문가, CFRE)</b><span>상식을 뒤집은 기부자들의 문제 정의</span></span></a>
+        <a class="fa-lec" href="https://youtu.be/DTUFfN3oWHU" data-yt="DTUFfN3oWHU" target="_blank" rel="noopener"><span class="fa-lec-img"><img src="assets/images/fa-lectures/DTUFfN3oWHU.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="fa-lec-txt"><b>최지혜 (국제공인모금전문가, CFRE)</b><span>거대한 부의 이전, 이 돈은 어디로 가야 할까</span></span></a>
+        <a class="fa-lec" href="https://youtu.be/wDGBfwCBbS8" data-yt="wDGBfwCBbS8" target="_blank" rel="noopener"><span class="fa-lec-img"><img src="assets/images/fa-lectures/wDGBfwCBbS8.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="fa-lec-txt"><b>정승인 대표</b><span>진정한 리더의 조건</span></span></a>
+        <a class="fa-lec" href="https://youtu.be/9aWUtMsVJj8" data-yt="9aWUtMsVJj8" target="_blank" rel="noopener"><span class="fa-lec-img"><img src="assets/images/fa-lectures/9aWUtMsVJj8.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="fa-lec-txt"><b>정승인 대표</b><span>완벽하지 않아도 한 걸음을 내디뎌야 하는 이유</span></span></a>
+        <a class="fa-lec" href="https://youtu.be/Kmo8giC2CE0" data-yt="Kmo8giC2CE0" target="_blank" rel="noopener"><span class="fa-lec-img"><img src="assets/images/fa-lectures/Kmo8giC2CE0.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="fa-lec-txt"><b>정승인 대표</b><span>성취가 되는 비밀, 목적의 힘</span></span></a>
+        <a class="fa-lec" href="https://youtu.be/ubvBXe3LnUA" data-yt="ubvBXe3LnUA" target="_blank" rel="noopener"><span class="fa-lec-img"><img src="assets/images/fa-lectures/ubvBXe3LnUA.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="fa-lec-txt"><b>서응교 교수</b><span>경험의 함정을 깨는 디자인씽킹</span></span></a>
+        <a class="fa-lec" href="https://youtu.be/yRel0WYL65E" data-yt="yRel0WYL65E" target="_blank" rel="noopener"><span class="fa-lec-img"><img src="assets/images/fa-lectures/yRel0WYL65E.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="fa-lec-txt"><b>김수연 교수</b><span>디자인씽킹의 첫 단계, 공감</span></span></a>
+        <a class="fa-lec" href="https://youtu.be/6Bw9-sNlwrY" data-yt="6Bw9-sNlwrY" target="_blank" rel="noopener"><span class="fa-lec-img"><img src="assets/images/fa-lectures/6Bw9-sNlwrY.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="fa-lec-txt"><b>김수연 교수</b><span>30분 만에 아이디어 100개 뽑는 회의법</span></span></a>
+        <a class="fa-lec" href="https://youtu.be/guX01n3l9E0" data-yt="guX01n3l9E0" target="_blank" rel="noopener"><span class="fa-lec-img"><img src="assets/images/fa-lectures/guX01n3l9E0.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="fa-lec-txt"><b>김수연 교수</b><span>브레인스토밍의 숨겨진 규칙</span></span></a>
+        <a class="fa-lec" href="https://youtu.be/ge2t9RpMiS0" data-yt="ge2t9RpMiS0" target="_blank" rel="noopener"><span class="fa-lec-img"><img src="assets/images/fa-lectures/ge2t9RpMiS0.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="fa-lec-txt"><b>김수연 교수</b><span>1시간 회의보다 확실한 아이디어 도출법</span></span></a>
+      </div>
+      <h3 class="fa-lec-h">1기에 함께한 강사</h3>
+      <div class="fa-lec-grid">
+        <a class="fa-lec" href="https://youtu.be/i-D8-wou5BI" data-yt="i-D8-wou5BI" target="_blank" rel="noopener"><span class="fa-lec-img"><img src="assets/images/fa-lectures/i-D8-wou5BI.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="fa-lec-txt"><b>노태정 작가</b><span>표현의 자유, 대한민국의 현실</span></span></a>
+        <a class="fa-lec" href="https://youtu.be/aITk41gVyTI" data-yt="aITk41gVyTI" target="_blank" rel="noopener"><span class="fa-lec-img"><img src="assets/images/fa-lectures/aITk41gVyTI.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="fa-lec-txt"><b>노태정 작가</b><span>AI 감시 사회와 소셜스코어 제도</span></span></a>
+        <a class="fa-lec" href="https://youtu.be/cQ2dm18G-2Q" data-yt="cQ2dm18G-2Q" target="_blank" rel="noopener"><span class="fa-lec-img"><img src="assets/images/fa-lectures/cQ2dm18G-2Q.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="fa-lec-txt"><b>노태정 작가</b><span>표현하지 않는 신념은 가짜일까</span></span></a>
+        <a class="fa-lec" href="https://youtu.be/Ba4qsaP_AK0" data-yt="Ba4qsaP_AK0" target="_blank" rel="noopener"><span class="fa-lec-img"><img src="assets/images/fa-lectures/Ba4qsaP_AK0.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="fa-lec-txt"><b>박은지 교수</b><span>실력이 있어도 알려지지 않는 이유, PR의 타이밍</span></span></a>
+        <a class="fa-lec" href="https://youtu.be/GEPyvS63A2g" data-yt="GEPyvS63A2g" target="_blank" rel="noopener"><span class="fa-lec-img"><img src="assets/images/fa-lectures/GEPyvS63A2g.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="fa-lec-txt"><b>박은지 교수</b><span>정부가 AI 행사를 여는 진짜 이유</span></span></a>
+      </div>
+    </div>
+    <dialog class="fa-lec-dlg" id="fa-lec-dlg" aria-label="강의 영상">
+      <div class="fa-lec-frame"></div>
+      <div class="fa-lec-bar"><a href="#" target="_blank" rel="noopener">YouTube에서 보기 ↗</a><button type="button">닫기</button></div>
+    </dialog>
 
     <!-- 프로그램 소개 -->
     <div class="fa-section">
@@ -699,7 +762,7 @@
             <ul class="fa-stage-items">
               <li>1주 (5/2): 오프닝 데이 · 법과 국가 시스템 — 이은경 변호사</li>
               <li>2주 (5/9): AI 기술 트렌드 · 옳은 가치 정립 — 박은지 교수 · 노태정 작가</li>
-              <li>3주 (5/16): 경제와 시장의 본질 · NGO의 역할 — 양준모 교수 · 최지혜 대표</li>
+              <li>3주 (5/16): 경제와 시장의 본질 · NGO의 역할 — 양준모 교수 · 최지혜 (국제공인모금전문가, CFRE)</li>
               <li>4주 (5/23): 나의 분야 찾기 (강연 + 워크숍) — 정승인 대표</li>
             </ul>
             <div class="fa-stage-outcome">
@@ -786,7 +849,7 @@
         <div class="fa-faculty-item"><span class="fa-faculty-name">박은지 교수</span><span class="fa-faculty-topic">AI 기술 트렌드</span></div>
         <div class="fa-faculty-item"><span class="fa-faculty-name">노태정 작가</span><span class="fa-faculty-topic">옳은 가치 정립</span></div>
         <div class="fa-faculty-item"><span class="fa-faculty-name">양준모 교수</span><span class="fa-faculty-topic">경제와 시장의 본질</span></div>
-        <div class="fa-faculty-item"><span class="fa-faculty-name">최지혜 대표</span><span class="fa-faculty-topic">NGO의 역할과 현장</span></div>
+        <div class="fa-faculty-item"><span class="fa-faculty-name">최지혜 (국제공인모금전문가, CFRE)</span><span class="fa-faculty-topic">NGO의 역할과 현장</span></div>
         <div class="fa-faculty-item"><span class="fa-faculty-name">정승인 대표</span><span class="fa-faculty-topic">나의 분야 찾기</span></div>
         <div class="fa-faculty-item"><span class="fa-faculty-name">조평세 박사</span><span class="fa-faculty-topic">자유민주주의의 뿌리와 역사</span></div>
         <div class="fa-faculty-item"><span class="fa-faculty-name">김형주 교수</span><span class="fa-faculty-topic">AI 시대의 자유와 행복</span></div>
@@ -870,7 +933,31 @@ function goBack() {
   }
 })();
 </script>
-  <script src="assets/js/i18n-map.js?v=54"></script>
+  <script>
+  /* 강의 영상: 누르면 페이지 안에서 재생 (안 되는 브라우저는 유튜브로 이동) */
+  (function () {
+    var d = document.getElementById('fa-lec-dlg');
+    if (!d || !d.showModal) return;
+    var f = d.querySelector('.fa-lec-frame'), a = d.querySelector('a');
+    document.querySelectorAll('.fa-lec').forEach(function (c) {
+      c.addEventListener('click', function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        var i = document.createElement('iframe');
+        i.src = 'https://www.youtube-nocookie.com/embed/' + c.dataset.yt + '?autoplay=1&rel=0&playsinline=1';
+        i.title = c.querySelector('.fa-lec-txt').textContent;
+        i.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        i.referrerPolicy = 'strict-origin-when-cross-origin';
+        i.allowFullscreen = true;
+        f.replaceChildren(i); a.href = c.href; d.showModal();
+      });
+    });
+    d.querySelector('button').addEventListener('click', function () { d.close(); });
+    d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+    d.addEventListener('close', function () { f.replaceChildren(); });
+  })();
+  </script>
+  <script src="assets/js/i18n-map.js?v=55"></script>
   <script src="assets/js/i18n.js?v=36"></script>
   <script src="assets/js/main.js?v=7"></script>
 </body>
