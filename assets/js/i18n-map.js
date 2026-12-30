@@ -1,5 +1,22 @@
 /* TIEUM KO→EN text-node translation map — auto-applied by i18n.js applyTextMap() */
 window.KO2EN = {
+ /* ── 2026-12-30 미래아카데미 2기 회차별 강의 내용 ── */
+ "12주 동안 이런 내용을 배웁니다": "What You Will Learn in 12 Weeks",
+ "[1~3회] 기준을 세우다": "[Sessions 1–3] Setting Standards",
+ "1회 개강식, 12주 뒤 만들 결과물 미리 보기": "Session 1: Opening ceremony and a preview of what you will produce in 12 weeks",
+ "2회 변하지 않는 핵심 가치 (조평세 박사), 전원 3분 스피치": "Session 2: Core values that do not change (Dr. Cho Pyeong-se), 3-minute speeches by everyone",
+ "3회 AI 시대, 무엇이 변하고 무엇이 남는가 (정승인 대표, 함재봉 전 아산정책연구원장), 나의 분야 찾기": "Session 3: What changes and what remains in the AI era (CEO Jung Seung-in; Hahm Chaibong, former President of the Asan Institute for Policy Studies), finding your field",
+ "[4~7회] 여섯 분야를 현장 전문가에게 듣다": "[Sessions 4–7] Six Fields, Taught by Practitioners",
+ "4회 법·제도 / 교육·가정": "Session 4: Law & institutions / Education & family",
+ "5회 정치·외교안보 (이춘근 박사) / 경제·기업가정신": "Session 5: Politics, foreign affairs & security (Dr. Lee Choon-kun) / Economy & entrepreneurship",
+ "6회 문화·미디어 / 시민사회·NGO (최지혜 국제공인모금전문가, CFRE)": "Session 6: Culture & media / Civil society & NGOs (Choi Ji-hye, Certified Fund Raising Executive, CFRE)",
+ "7회 건국사 특강 (김형석 전 독립기념관장), 디자인씽킹 소개": "Session 7: Special lecture on Korea's founding history (Kim Hyung-seok, former Director, Independence Hall of Korea), introduction to design thinking",
+ "[8~11회] 팀으로 실제 문제를 풀다": "[Sessions 8–11] Solving Real Problems as a Team",
+ "관심 분야로 팀을 꾸려 문제를 정하고 해법을 만드는 디자인씽킹 프로젝트 (김수연·서응교 교수)": "A design thinking project: form a team around a shared field, define a problem and build a solution (Prof. Kim Su-yeon and Prof. Seo Eung-gyo)",
+ "현장 실무자 특강 (임진기 상임대표), AI 활용 특강": "Special lectures by a field practitioner (Executive Director Lim Jin-ki) and on using AI",
+ "[12회] 성과 공유회·수료식: 팀 발표와 개인 1분 피칭": "[Session 12] Showcase & Graduation: Team Presentations and 1-Minute Personal Pitches",
+ "과정 중 리더십 코칭 (고봉익 이사장), 수료 후 멘토링과 1·2기 동문 모임": "Leadership coaching during the program (Chairman Ko Bong-ik), mentoring after graduation and Cohort 1–2 alumni gatherings",
+ "※ 이름이 없는 강의는 강사를 모시는 중입니다. 순서와 강사는 사정에 따라 바뀔 수 있습니다.": "※ Sessions without a name are still being staffed. The order and lecturers may change.",
  /* ── 2026-12-29 미래아카데미 강의 영상 ── */
  "강의 영상 미리 보기": "Lecture Previews",
  "1기 강의에서 뽑은 20초~2분짜리 영상 17편입니다. 궁금한 강사부터 골라 보세요.": "Seventeen clips from Cohort 1 lectures, 20 seconds to 2 minutes each (in Korean). Start with any lecturer you like.",
